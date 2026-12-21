@@ -187,8 +187,8 @@ class ShieldService : VpnService() {
     private fun handle(p: UdpPacket) {
         if (!isOurDns(p)) return
         val t0 = System.nanoTime()
-        val q = Dns.parseQuestion(p.data, p.dnsOff, p.dnsLen)
         val query = p.data.copyOfRange(p.dnsOff, p.dnsOff + p.dnsLen)
+        val q = Dns.parseQuestion(query, 0, query.size)
         if (q == null) { // not parseable: pass through untouched
             val r = app.resolver?.resolve(query) ?: Dns.servfail(query, 0, null)
             send(p, r)
