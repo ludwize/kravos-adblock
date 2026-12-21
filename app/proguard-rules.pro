@@ -1,0 +1,26 @@
+-keep class net.kravos.adblock.vpn.** { *; }
+-keep class net.kravos.adblock.work.** { *; }
+-keepattributes JavascriptInterface
+-dontwarn org.checkerframework.**
+-dontwarn com.google.errorprone.annotations.**
+-dontwarn javax.annotation.**
+-dontwarn com.google.j2objc.annotations.**
+-dontwarn okhttp3.internal.platform.**
+-dontwarn org.conscrypt.**
+-dontwarn org.bouncycastle.**
+-dontwarn org.openjsse.**
+
+# NewPipe extractor (+ Rhino JS engine, protobuf, jsoup)
+-keep class org.schabi.newpipe.extractor.** { *; }
+-keep class org.mozilla.javascript.** { *; }
+-keep class org.mozilla.classfile.ClassFileWriter
+-dontwarn org.mozilla.javascript.JavaToJSONConverters
+-dontwarn org.mozilla.javascript.tools.**
+-dontwarn java.beans.**
+-dontwarn javax.script.**
+-dontwarn jdk.dynalink.**
+-dontwarn com.google.protobuf.**
+-dontwarn org.jsoup.**
+-dontwarn com.grack.nanojson.**
+-dontwarn edu.umd.cs.findbugs.annotations.**
+-dontwarn org.jspecify.annotations.**
