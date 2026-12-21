@@ -1,0 +1,44 @@
+[Adblock Plus]
+! Title: HaGeZi's Xiaomi Tracker - blocks built-in trackers from devices, apps, and OSes!
+! Description: Blocks the Xiaomi native trackers baked into devices, services, and operating systems that quietly track what you do.
+! Homepage: https://github.com/hagezi/dns-blocklists
+! License: https://github.com/hagezi/dns-blocklists/blob/main/LICENSE
+! Issues: https://github.com/hagezi/dns-blocklists/issues
+! Disclaimer: https://github.com/hagezi/dns-blocklists/blob/main/README.md#disclaimer
+! Expires: 8 hours
+! Last modified: 19 Dec 2026 17:58 UTC
+! Version: 2026.1219.1758.58
+! Syntax: AdBlock
+! Number of entries: 365
+!
+||traffic-media.co.uk^
+||mistat.india.xiaomi.com.edgesuite.net^
+||ad.intl.xiaomi.com.edgesuite.net^
+||mistat.intl.xiaomi.com.edgesuite.net^
+||mistat.rus.xiaomi.com.edgesuite.net^
+||auth.api.gitv.tv^
+||pb.bi.gitv.tv^
+||appstore.ptmi.gitv.tv^
+||nl.rcd.ptqy.gitv.tv^
+||msg.video.ptqy.gitv.tv^
+||msg2.video.ptqy.gitv.tv^
+||sdk-cache.video.ptqy.gitv.tv^
+||time.video.ptqy.gitv.tv^
+||openapi.vip.ptqy.gitv.tv^
+||cupid.ptqy.gitv.tv^
+||ip.ptqy.gitv.tv^
+||msg.ptqy.gitv.tv^
+||msga.ptqy.gitv.tv^
+||ota.ptqy.gitv.tv^
+||puma-api.ptqy.gitv.tv^
+||sdk.ptqy.gitv.tv^
+||si.ptqy.gitv.tv^
+||static.ptqy.gitv.tv^
+||mistat.xiaomi.com.download.ks-cdn.com^
+||mistat.india.xiaomi.com.ksyna.net^
+||ad.intl.xiaomi.com.ksyna.net^
+||mistat.intl.xiaomi.com.ksyna.net^
+||mistat.rus.xiaomi.com.ksyna.net^
+||ad.intl.xiaomi.com.mgslb.com^
+||ad.xiaomi.com.mgslb.com^
+||mistat.xiaomi.com.mgslb.com^

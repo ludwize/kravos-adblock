@@ -1,0 +1,42 @@
+!
+! Title: AdGuard DNS filter
+! Description: Filter composed of several other filters (AdGuard Base filter, Tracking Protection filter, Mobile ads filter, EasyList, EasyPrivacy, etc) and simplified specifically to be better compatible with DNS-level ad blocking.
+! Homepage: https://github.com/AdguardTeam/AdguardSDNSFilter
+! License: https://github.com/AdguardTeam/AdguardSDNSFilter/blob/master/LICENSE
+! Last modified: 2026-12-21T10:09:24.977Z
+!
+! Compiled by @adguard/hostlist-compiler v2.1.0
+!
+!
+! Source name: AdGuard Base filter ad servers
+! Source: https://adguardteam.github.io/AdguardFilters/BaseFilter/sections/adservers.txt
+!
+!
+! This section contains the list of third-party advertising networks domains.
+! Note, that we only put rules that block full domains here and not URL parts (there's `general_url.txt` for that). Also, it must be domains that are used in a third-party context.
+! The rules with hints are at the end of file.
+!
+! Good: ||doubleclick.net^$third-party
+! Bad: /banner.jpg (should be in general_url.txt)
+! Bad: ||adssubdomain.legitwebsite.com^ (should be in adservers_firstparty.txt)
+!
+!
+!
+||blazingcdn.link^
+||pagazqoxgn.de^
+||rude-movie.com^
+||belatedexternal.com^
+||unfolded-uncle.com^
+||plump-plastic.com^
+||abimagecdn.com^
+||d7oc8z3lu6svo.cloudfront.net^
+||ambersequence.com^
+||bony-teaching.com^
+||noobstriker.com^
+||admediacore.com^
+||adexchangeclear.com^
+||riskaudioblinked.com^
+||truthful-game.com^
+||bruisedpollution.com^
+||grandiose-object.com^
+||heroagigo.

@@ -1,0 +1,44 @@
+[Adblock Plus]
+! Title: HaGeZi's Samsung Tracker - blocks built-in trackers from devices, apps, and OSes!
+! Description: Blocks the Samsung native trackers baked into devices, services, and operating systems that quietly track what you do.
+! Homepage: https://github.com/hagezi/dns-blocklists
+! License: https://github.com/hagezi/dns-blocklists/blob/main/LICENSE
+! Issues: https://github.com/hagezi/dns-blocklists/issues
+! Disclaimer: https://github.com/hagezi/dns-blocklists/blob/main/README.md#disclaimer
+! Expires: 8 hours
+! Last modified: 18 Dec 2026 22:19 UTC
+! Version: 2026.1218.2219.17
+! Syntax: AdBlock
+! Number of entries: 194
+!
+||samsung-com.112.2o7.net^
+||samsungcard.data.adobedc.net^
+||samsungads.adsmeasurement.com^
+||samsung.appnext.com^
+||samsung.attn.tv^
+||samsungrum.beusable.net^
+||samsungscript.beusable.net^
+||samsung.bimtrackapp.co^
+||cn-api.mcsvc.samsung.com.cn^
+||smetrics.samsung.com.cn^
+||samsungott.sora.yoyi.com.cn^
+||fast.samsungsingapore.demdex.net^
+||samsung.demdex.net^
+||samsung-benelux.demdex.net^
+||samsung-france.demdex.net^
+||samsung-germany.demdex.net^
+||samsung-italy.demdex.net^
+||samsung-mena.demdex.net^
+||samsung-nordics.demdex.net^
+||samsung-poland.demdex.net^
+||samsungafrica.demdex.net^
+||samsungau.demdex.net^
+||samsungbrazil.demdex.net^
+||samsungcanada.demdex.net^
+||samsungcard.demdex.net^
+||samsungcis.demdex.net^
+||samsungelectronicsamericainc.demdex.net^
+||samsungeu.demdex.net^
+||samsungeucdm.demdex.net^
+||samsungeverland.demdex.net^
+||samsunghq

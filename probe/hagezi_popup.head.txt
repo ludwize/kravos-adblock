@@ -1,0 +1,55 @@
+[Adblock Plus]
+! Title: HaGeZi's Pop-Up Ads - stops annoying and malicious pop-ups!
+! Description: Targets pop-up ads that range from annoying to outright malicious.
+! Homepage: https://github.com/hagezi/dns-blocklists
+! License: https://github.com/hagezi/dns-blocklists/blob/main/LICENSE
+! Issues: https://github.com/hagezi/dns-blocklists/issues
+! Disclaimer: https://github.com/hagezi/dns-blocklists/blob/main/README.md#disclaimer
+! Expires: 8 hours
+! Last modified: 21 Dec 2026 10:45 UTC
+! Version: 2026.1221.1045.07
+! Syntax: AdBlock
+! Number of entries: 72149
+!
+||0.07c225f3.online^
+||9.07c225f3.online^
+||ads.123net.jp^
+||s.18ramp.com^
+||lib-f6libtpovfl7jzihv76x3blk.1lib.at^
+||fallback.1million-sp2.online^
+||ads.1mindrama.net^
+||ad.22betpartners.com^
+||ex.24smi.info^
+||bjl.2jiagong.com^
+||gcdn.2mdn.net^
+||polufredsoa.2mydns.net^
+||s.4cola.com^
+||demo.52koala.com^
+||cpa.8na4zpze.com^
+||prod.cm.publishers.advertising.a2z.com^
+||u51.aabdmn.com^
+||rtapi.abbi.io^
+||easybank.abojo.dev^
+||tool.acces-vod.com^
+||static.accesstrade.vn^
+||magicplayer-s.acestream.net^
+||zy.acidaldimin.qpon^
+||ty.acknownhawing.cyou^
+||tr.acobt.tech^
+||track.acqvoluum.com^
+||tracking.actualidad.es^
+||vmap.v.ad-generation.jp^
+||api.ad-locus.com^
+||info.ad-shield.io^
+||ads.ad2iction.com^
+||ads.adadapted.com^
+||api.adaether.com^
+||mobiledl.adboe.com^
+||search.adcaffe.com^
+||exchange.add-solution.de^
+||as.adfonic.net^
+||ads.adinmotech.com^
+||bms1.adjarabet.com^
+||prod.adjoe.zone^
+||cdn-api.admost.com^
+||med-api.

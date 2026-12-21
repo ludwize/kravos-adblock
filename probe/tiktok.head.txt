@@ -1,0 +1,40 @@
+[Adblock Plus]
+! Title: HaGeZi's TikTok Tracker - blocks built-in trackers from devices, apps, and OSes!
+! Description: Blocks the TikTok native trackers baked into devices, services, and operating systems that quietly track what you do.
+! Homepage: https://github.com/hagezi/dns-blocklists
+! License: https://github.com/hagezi/dns-blocklists/blob/main/LICENSE
+! Issues: https://github.com/hagezi/dns-blocklists/issues
+! Disclaimer: https://github.com/hagezi/dns-blocklists/blob/main/README.md#disclaimer
+! Expires: 8 hours
+! Last modified: 18 Dec 2026 22:18 UTC
+! Version: 2026.1218.2218.00
+! Syntax: AdBlock
+! Number of entries: 541
+!
+||analytics.us.tiktok.com.bytedance.akadns.net^
+||analytics.us.tiktok.com.bytewlb.akadns.net^
+||analytics.tiktok.com.bytewlb.akadns.net^
+||analytics.us.tiktok.com-row.bytewlb.akadns.net^
+||ads-sg.business-tiktok.com^
+||ads-va.business-tiktok.com^
+||frontier.byteoversea.com^
+||gplog-sg.byteoversea.com^
+||gplog-va.byteoversea.com^
+||gplog-va-useast2a.byteoversea.com^
+||gpm-mon-sg.byteoversea.com^
+||gpm-mon-va.byteoversea.com^
+||gpm-mon-va-useast1a.byteoversea.com^
+||gpm-mon-va-useast2a.byteoversea.com^
+||log.byteoversea.com^
+||log15.byteoversea.com^
+||log16.byteoversea.com^
+||maliva-mcs.byteoversea.com^
+||maliva-mcs-useast2a.byteoversea.com^
+||mon.byteoversea.com^
+||mon-csj-maliva-ios.byteoversea.com^
+||mon-va.byteoversea.com^
+||mon-va-useast2a.byteoversea.com^
+||mssdk-sg.byteoversea.com^
+||mssdk-sg-bu.byteoversea.com^
+||mssdk-va.byteoversea.com^
+||mssd

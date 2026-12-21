@@ -1,0 +1,38 @@
+[Adblock Plus]
+! Title: HaGeZi's LG webOS Tracker - blocks built-in trackers from devices, apps, and OSes!
+! Description: Blocks the LG webOS native trackers baked into devices, services, and operating systems that quietly track what you do.
+! Homepage: https://github.com/hagezi/dns-blocklists
+! License: https://github.com/hagezi/dns-blocklists/blob/main/LICENSE
+! Issues: https://github.com/hagezi/dns-blocklists/issues
+! Disclaimer: https://github.com/hagezi/dns-blocklists/blob/main/README.md#disclaimer
+! Expires: 8 hours
+! Last modified: 18 Dec 2026 22:18 UTC
+! Version: 2026.1218.2218.25
+! Syntax: AdBlock
+! Number of entries: 463
+!
+||lgads.adsmeasurement.com^
+||ae-ad-lgsmartad-com.aws-prd.net^
+||ae-info-lgsmartad-com.aws-prd.net^
+||ae-rdx2-lgtvsdp-com.aws-prd.net^
+||af-ad-lgsmartad-com.aws-prd.net^
+||af-info-lgsmartad-com.aws-prd.net^
+||af-rdx2-lgtvsdp-com.aws-prd.net^
+||ag-ad-lgsmartad-com.aws-prd.net^
+||ag-rdx2-lgtvsdp-com.aws-prd.net^
+||ai-rdx2-lgtvsdp-com.aws-prd.net^
+||al-ad-lgsmartad-com.aws-prd.net^
+||al-info-lgsmartad-com.aws-prd.net^
+||al-rdx2-lgtvsdp-com.aws-prd.net^
+||am-ad-lgsmartad-com.aws-prd.net^
+||am-rdx2-lgtvsdp-com.aws-prd.net^
+||ao-ad-lgsmartad-com.aws-prd.net^
+||ao-info-lgsmartad-com.aws-prd.net^
+||ao-rdx2-lgtvsdp-com.aws-prd.net^
+||ar-ad-lgsmartad-com.aws-prd.net^
+||ar-info-lgsmartad-com.aws-prd.net^
+||ar-rdx2-lgtvsdp-com.aws-prd.net^
+||at-ad-lgsmartad-com.aws-prd.net^
+||at-info-lgsmartad-com.aws-prd.net^
+||at-rdx2-lgtvsdp-com.aws-prd.net^
+||au-ad-lgsmar

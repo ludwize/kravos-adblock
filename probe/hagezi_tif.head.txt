@@ -1,0 +1,36 @@
+[Adblock Plus]
+! Title: HaGeZi's Threat Intelligence Feeds - a serious security boost (recommended)
+! Description: This blocklist targets malware, cryptojacking, scams, spam, and phishing. It blocks domains known for spreading malware, running phishing attacks, and hosting command-and-control servers.
+! Warning: This list is huge and can eat up a lot of memory depending on your ad blocker. If that's an issue, grab the medium or mini version instead. It's too big for the iOS AdGuard mobile app, and AdGuard Home needs at least 2 GB RAM. The RPZ version had to be split into two files because of its size, you need both.
+! Homepage: https://github.com/hagezi/dns-blocklists
+! License: https://github.com/hagezi/dns-blocklists/blob/main/LICENSE
+! Issues: https://github.com/hagezi/dns-blocklists/issues
+! Disclaimer: https://github.com/hagezi/dns-blocklists/blob/main/README.md#disclaimer
+! Expires: 8 hours
+! Last modified: 21 Dec 2026 10:52 UTC
+! Version: 2026.1221.1052.48
+! Syntax: AdBlock
+! Number of entries: 881939
+!
+||m.0-f.uk^
+||m.0000481.com^
+||sub2.000181.xyz^
+||api.000339.xyz^
+||m.0006222.com^
+||i2qnb37.0009tv4ankr8.top^
+||onwineeu.001.bg^
+||allegro.00123192s.casa^
+||baarai.001577.xyz^
+||m.001mika.com^
+||allegro.002309gii.surf^
+||allegro.00239g8g8g8.pl^
+||allegro.002potewi4.surf^
+||allegro.003120312goo.click^
+||m.00395.net^
+||hook.cap.0041600.xyz^
+||cn.sub2.004535.xyz^
+||us.sub2.004535.xyz^
+||allegrolokalnie.004852.vu^
+||allegrolokalnie.005217.click^
+||m.0066xing.com^
+||m.00711

@@ -1,0 +1,39 @@
+[Adblock Plus]
+! Title: HaGeZi's Amazon Tracker - blocks built-in trackers from devices, apps, and OSes!
+! Description: Blocks the Amazon native trackers baked into devices, services, and operating systems that quietly track what you do.
+! Homepage: https://github.com/hagezi/dns-blocklists
+! License: https://github.com/hagezi/dns-blocklists/blob/main/LICENSE
+! Issues: https://github.com/hagezi/dns-blocklists/issues
+! Disclaimer: https://github.com/hagezi/dns-blocklists/blob/main/README.md#disclaimer
+! Expires: 8 hours
+! Last modified: 18 Dec 2026 22:17 UTC
+! Version: 2026.1218.2217.30
+! Syntax: AdBlock
+! Number of entries: 375
+!
+||3px.axp.amazon-adsystem.com^
+||aan.amazon.co.jp^
+||aan.amazon.co.uk^
+||aan.amazon.com^
+||aan.amazon.de^
+||aan.amazon.es^
+||aan.amazon.fr^
+||aan.amazon.in^
+||aan.amazon.it^
+||aax-apse-dtb-mobile-events.amazon-adsystem.com^
+||aax-apse-dtb-mobile.amazon-adsystem.com^
+||aax-apse-dtb-web.amazon-adsystem.com^
+||aax-audio.amazon-adsystem.amazon.com^
+||aax-audio.amazon-adsystem.com^
+||aax-beta-us-east.axp.amazon-adsystem.com^
+||aax-cpm.amazon-adsystem.amazon.com^
+||aax-cpm.amazon-adsystem.com^
+||aax-dtb-cf.amazon-adsystem.amazon.com^
+||aax-dtb-cf.amazon-adsystem.com^
+||aax-dtb-legacy.amazon-adsystem.amazon.com^
+||aax-dtb-legacy.amazon-adsystem.com^
+||aax-dtb-mobile-bids-geo.amazon-adsystem.amazon.com^
+||aax-dtb-mobile-bids-geo.amazon-adsystem.com^
+||aax-dtb-mobile-events.amazon-adsystem.amazon.com^
+||aax-dtb-mobile-events.amazon-adsystem.com^
+||aax-dtb-mobi
