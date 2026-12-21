@@ -195,28 +195,40 @@ private fun YtPlayer(v: Vid, onClose: () -> Unit) {
         try {
             val si = YtRepo.stream(v.url)
             info = si
+            android.util.Log.i("StitYT", "extracted '${si.name}' videoOnly=${si.videoOnlyStreams.size} audio=${si.audioStreams.size} muxed=${si.videoStreams.size} hls=${!si.hlsUrl.isNullOrEmpty()} dash=${!si.dashMpdUrl.isNullOrEmpty()}")
             val src = YtRepo.buildSource(si, app.prefs.ytMaxHeight.value.toIntOrNull() ?: 1080, factory)
             if (src == null) { error = "Nema reproduktivnog toka za ovaj video."; return@LaunchedEffect }
             player.setMediaSource(src)
             player.prepare()
             if (app.prefs.ytSponsorBlock.value) segments = YtRepo.sponsorSegments(v.url)
+            android.util.Log.i("StitYT", "sponsorblock segments=${segments.size}")
         } catch (e: Exception) {
+            android.util.Log.e("StitYT", "extract failed", e)
             error = e.message?.take(300) ?: e.javaClass.simpleName
         }
     }
     DisposableEffect(player) {
         val l = object : Player.Listener {
-            override fun onPlayerError(e: PlaybackException) { error = "Reprodukcija: ${e.errorCodeName}" }
+            override fun onPlayerError(e: PlaybackException) {
+                android.util.Log.e("StitYT", "player error ${e.errorCodeName}", e)
+                error = "Reprodukcija: ${e.errorCodeName}"
+            }
         }
         player.addListener(l)
         onDispose { player.removeListener(l) }
+    }
+    LaunchedEffect(Unit) {
+        while (true) {
+            delay(5000)
+            android.util.Log.i("StitYT", "state=${player.playbackState} playing=${player.isPlaying} pos=${player.currentPosition} size=${player.videoSize.width}x${player.videoSize.height}")
+        }
     }
     LaunchedEffect(segments) {
         if (segments.isEmpty()) return@LaunchedEffect
         while (true) {
             val pos = player.currentPosition
             val seg = segments.firstOrNull { pos >= it.start && pos < it.end - 400 }
-            if (seg != null) { player.seekTo(seg.end); skipped = "Preskočeno: ${seg.category}" }
+            if (seg != null) { android.util.Log.i("StitYT", "skip ${seg.category} ${seg.start}->${seg.end}"); player.seekTo(seg.end); skipped = "Preskočeno: ${seg.category}" }
             delay(400)
             if (skipped != null && pos > 0) { delay(1800); skipped = null }
         }
