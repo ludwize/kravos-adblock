@@ -1,0 +1,2 @@
+PING doubleclick.net (172.253.139.138) 56(84) bytes of data.
+PING example.com (104.20.23.154) 56(84) bytes of data.
