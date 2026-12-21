@@ -4,6 +4,12 @@ tapped Uključi/isključi
 shot 02-vpn-dialog
 tapped OK
 shot 03-home-on
+tapped Podešavanja
+tapped Proveri
+shot 06-update-check
+tapped Preuzmi i instaliraj
+shot 07-installer
+tapped Update
 shot 04-home-after-dns
 shot 05-home-scroll
 tapped Dnevnik
@@ -13,13 +19,24 @@ shot 20-filters
 tapped Ažuriraj
 shot 21-filters-updated
 shot 22-filters-scroll
-tapped Moja pravila
-shot 23-rules
 tapped Aplikacije
 shot 30-apps
-tapped YouTube
-shot 40-youtube
-tapped Zaštita
-tapped Podešavanja
+not found: Podešavanja
+not found: ~Podešavanja
 shot 50-settings
 shot 51-settings-scroll
+tapped Zaštita
+tapped Pauza 15 min
+shot 60-paused
+tapped Nastavi zaštitu
+tapped Podešavanja
+tapped Provajder
+tapped Quad9 (malver filter)
+tapped Protokol
+tapped DNS over TLS
+tapped Protokol
+not found: Obični UDP
+tapped Protokol
+not found: DNS over HTTPS
+not found: Provajder
+not found: Provajder
