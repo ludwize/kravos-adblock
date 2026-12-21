@@ -6,20 +6,20 @@ tapped OK
 shot 03-home-on
 shot 04-home-after-dns
 shot 05-home-scroll
-not found: Dnevnik
+tapped Dnevnik
 shot 10-log
-not found: Filteri
+tapped Filteri
 shot 20-filters
-not found: Ažuriraj
+tapped Ažuriraj
 shot 21-filters-updated
 shot 22-filters-scroll
-not found: Moja pravila
+tapped Moja pravila
 shot 23-rules
-not found: Aplikacije
+tapped Aplikacije
 shot 30-apps
 tapped YouTube
 shot 40-youtube
-not found: Zaštita
-not found: Podešavanja
+tapped Zaštita
+tapped Podešavanja
 shot 50-settings
 shot 51-settings-scroll
