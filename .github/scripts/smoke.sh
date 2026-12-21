@@ -18,6 +18,7 @@ bad()  { echo "FAIL  $*" >> "$SUM"; }
 note() { echo "INFO  $*" >> "$SUM"; }
 
 # find a node by exact text/desc (or substring with ~prefix) and tap it
+close_dialog() { dump; grep -q 'DNS provajder\|text="Protokol"' "$OUT/ui.xml" && adb shell input keyevent 4 && sleep 1; }
 tap_text() {
   dump
   python3 - "$1" "${2:-0}" "$OUT/ui.xml" <<'PY' > "$OUT/tap.txt"
@@ -118,7 +119,7 @@ go_tab "Dnevnik"; shot 10-log
 go_tab "Filteri"; shot 20-filters
 tap_text "Ažuriraj"; sleep 45; shot 21-filters-updated
 scroll; shot 22-filters-scroll
-expect_blocked ads.google.com "posle preuzimanja listi"
+expect_blocked adnxs.com "posle preuzimanja listi"
 go_tab "Aplikacije"; sleep 3; shot 30-apps
 go_tab "Podešavanja"; shot 50-settings
 scroll; shot 51-settings-scroll
@@ -139,12 +140,14 @@ if tap_text "Provajder"; then
   tap_text "Protokol" && tap_text "DNS over TLS"; sleep 4
   expect_allowed wikipedia.org "Quad9 DoT"
   expect_blocked ad.doubleclick.net "Quad9 DoT"
-  tap_text "Protokol" && tap_text "Obični UDP"; sleep 4
+  tap_text "Protokol" && tap_text "~Obični UDP"; sleep 4
   expect_allowed mozilla.org "Quad9 UDP"
-  tap_text "Protokol" && tap_text "DNS over HTTPS"; sleep 4
+  tap_text "Protokol" && tap_text "~DNS over HTTPS"; sleep 4
   expect_allowed debian.org "Quad9 DoH"
+  close_dialog
   tap_text "Provajder" && tap_text "Mullvad"; sleep 4
   expect_allowed kernel.org "Mullvad DoH"
+  close_dialog
   tap_text "Provajder" && tap_text "Cloudflare 1.1.1.1"; sleep 4
   expect_allowed python.org "Cloudflare DoH"
   shot 52-settings-dns
