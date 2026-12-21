@@ -104,7 +104,7 @@ private fun YtBrowse(onPlay: (Vid) -> Unit) {
             try {
                 items = if (q.isNullOrBlank()) YtRepo.trending() else YtRepo.search(q.trim())
                 title = if (q.isNullOrBlank()) "Popularno" else "Rezultati: ${q.trim()}"
-            } catch (e: Exception) {
+            } catch (e: Throwable) {
                 error = e.message?.take(200) ?: e.javaClass.simpleName
             }
             loading = false
@@ -202,7 +202,7 @@ private fun YtPlayer(v: Vid, onClose: () -> Unit) {
             player.prepare()
             if (app.prefs.ytSponsorBlock.value) segments = YtRepo.sponsorSegments(v.url)
             android.util.Log.i("StitYT", "sponsorblock segments=${segments.size}")
-        } catch (e: Exception) {
+        } catch (e: Throwable) {
             android.util.Log.e("StitYT", "extract failed", e)
             error = e.message?.take(300) ?: e.javaClass.simpleName
         }

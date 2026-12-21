@@ -34,12 +34,15 @@ if adb shell cmd package query-activities -a android.intent.action.MAIN -c andro
 adb shell monkey -p $PKG -c android.intent.category.LEANBACK_LAUNCHER 1 >/dev/null 2>&1
 sleep 12; shot 01-start
 echo "start -> $(focus)" >> "$OUT/focus.txt"
+F=$(focus); echo "initial -> $F" >> "$OUT/focus.txt"
+case "$F" in *Uključi*) ok "TV: dugme za uključivanje ima fokus odmah";; *) bad "TV: početni fokus je '$F', ne dugme";; esac
+key 21
 
 # walk the navigation rail with the D-pad
 for i in 1 2 3 4 5 6; do step 20 "DOWN $i" >/dev/null; shot "1$i-rail"; done
 for i in 1 2 3 4 5 6; do step 19 "UP $i" >/dev/null; done
-F=$(focus); echo "initial -> $F" >> "$OUT/focus.txt"
-case "$F" in *Uključi*) ok "TV: dugme za uključivanje ima fokus odmah";; *) bad "TV: početni fokus je '$F', ne dugme";; esac
+key 23; sleep 3; F2=$(step 22 "RIGHT to content")
+case "$F2" in *Uključi*) ok "TV: desno iz menija vodi pravo na dugme";; *) bad "TV: desno iz menija vodi na '$F2'";; esac
 key 23; sleep 4; shot 21-after-center
 adb shell uiautomator dump /sdcard/ui.xml >/dev/null 2>&1
 if adb shell cat /sdcard/ui.xml | grep -q "com.android.vpndialogs"; then

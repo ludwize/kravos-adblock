@@ -44,6 +44,8 @@ import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.focus.focusRequester
+import androidx.compose.ui.focus.focusProperties
+import androidx.compose.foundation.focusGroup
 import androidx.compose.ui.draw.clip
 import androidx.compose.ui.geometry.CornerRadius
 import androidx.compose.ui.geometry.Offset
@@ -112,7 +114,14 @@ fun HomeScreen(onSettings: () -> Unit) {
         runCatching { Settings.Global.getString(ctx.contentResolver, "private_dns_mode") }.getOrNull() == "hostname"
     }
 
-    Column(Modifier.fillMaxSize().verticalScroll(rememberScrollState()).padding(horizontal = 16.dp, vertical = 12.dp)) {
+    val tv = net.kravos.adblock.ui.components.LocalTv.current
+    val powerFocus = remember { androidx.compose.ui.focus.FocusRequester() }
+    LaunchedEffect(tv) { if (tv) runCatching { powerFocus.requestFocus() } }
+    @OptIn(androidx.compose.ui.ExperimentalComposeUiApi::class)
+    val enterPower = Modifier
+        .focusProperties { enter = { powerFocus } }
+        .focusGroup()
+    Column(enterPower.fillMaxSize().verticalScroll(rememberScrollState()).padding(horizontal = 16.dp, vertical = 12.dp)) {
         Row(verticalAlignment = Alignment.CenterVertically) {
             Text("Štit", style = MaterialTheme.typography.titleLarge, modifier = Modifier.weight(1f))
             IconButton(onClick = onSettings, modifier = Modifier.focusRing(CircleShape)) { Icon(Icons.Filled.Settings, "Podešavanja") }
@@ -121,9 +130,6 @@ fun HomeScreen(onSettings: () -> Unit) {
 
         Column(Modifier.fillMaxWidth(), horizontalAlignment = Alignment.CenterHorizontally) {
             val ring = if (!running) MaterialTheme.colorScheme.outline else if (isPaused) K.Warn else K.Accent
-            val tv = net.kravos.adblock.ui.components.LocalTv.current
-            val powerFocus = remember { androidx.compose.ui.focus.FocusRequester() }
-            LaunchedEffect(tv) { if (tv) runCatching { powerFocus.requestFocus() } }
             Box(
                 Modifier.size(170.dp).focusRequester(powerFocus).focusRing(CircleShape).clip(CircleShape)
                     .background(ring.copy(alpha = 0.16f))
