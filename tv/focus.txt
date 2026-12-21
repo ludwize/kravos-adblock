@@ -26,7 +26,7 @@ rail DOWN 4 -> Podešavanja
 into content 4 -> Rezervni obični DNS
 content DOWN 4 -> Odgovor za blokirane
 rail DOWN 5 -> YouTube
-into content 5 -> 4:35
-content DOWN 5 -> 5:04:29
-youtube content -> 4:35
+into content 5 -> 56:07
+content DOWN 5 -> 4:35
+youtube content -> 56:07
 after search -> Uključi/isključi
