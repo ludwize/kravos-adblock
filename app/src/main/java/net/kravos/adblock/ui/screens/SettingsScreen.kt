@@ -16,7 +16,7 @@ import androidx.compose.foundation.verticalScroll
 import androidx.compose.material3.Button
 import androidx.compose.material3.LinearProgressIndicator
 import androidx.compose.material3.MaterialTheme
-import androidx.compose.material3.OutlinedTextField
+import net.kravos.adblock.ui.components.KTextField
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.collectAsState
@@ -82,7 +82,7 @@ fun SettingsScreen(onBack: () -> Unit) {
             ValueRow("Protokol", when (protocol) { "dot" -> "DNS over TLS"; "udp" -> "Obični UDP"; else -> "DNS over HTTPS" }) { dlg = "protocol" }
         }
         if (upstream == "custom") {
-            OutlinedTextField(
+            KTextField(
                 customText, { customText = it; p.customUpstream.value = it.trim() },
                 label = { Text("https://…/dns-query, tls://host ili IP") }, singleLine = true, modifier = Modifier.fillMaxWidth(),
             )

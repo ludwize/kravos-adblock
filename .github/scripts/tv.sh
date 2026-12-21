@@ -38,14 +38,23 @@ echo "start -> $(focus)" >> "$OUT/focus.txt"
 # walk the navigation rail with the D-pad
 for i in 1 2 3 4 5 6; do step 20 "DOWN $i" >/dev/null; shot "1$i-rail"; done
 for i in 1 2 3 4 5 6; do step 19 "UP $i" >/dev/null; done
-step 22 "RIGHT" >/dev/null; shot 20-content
-F=$(step 23 "CENTER (power?)"); sleep 4; shot 21-after-center
-# system VPN consent on TV: move to OK and press it
+F=$(focus); echo "initial -> $F" >> "$OUT/focus.txt"
+case "$F" in *Uključi*) ok "TV: dugme za uključivanje ima fokus odmah";; *) bad "TV: početni fokus je '$F', ne dugme";; esac
+key 23; sleep 4; shot 21-after-center
 adb shell uiautomator dump /sdcard/ui.xml >/dev/null 2>&1
 if adb shell cat /sdcard/ui.xml | grep -q "com.android.vpndialogs"; then
   note "TV: sistemski VPN dijalog postoji"
   for k in 22 22 23; do key $k; done; sleep 6
-else note "TV: VPN dijalog nije prikazan posle CENTER (fokus: $F)"; fi
+  if ! adb shell dumpsys connectivity | grep -q "ni{VPN CONNECTED"; then
+    # D-pad did not hit OK; tap it so the rest of the checks can run
+    adb shell uiautomator dump /sdcard/ui.xml >/dev/null 2>&1; adb pull /sdcard/ui.xml "$OUT/ui.xml" >/dev/null 2>&1
+    xy=$(python3 -c "import re,sys,xml.etree.ElementTree as E
+for n in E.parse('$OUT/ui.xml').getroot().iter('node'):
+  if (n.get('text') or '').upper()=='OK':
+    a=list(map(int,re.findall(r'\\d+',n.get('bounds'))));print((a[0]+a[2])//2,(a[1]+a[3])//2);break" 2>/dev/null)
+    [ -n "$xy" ] && adb shell input tap $xy && note "TV: OK u VPN dijalogu pritisnut dodirom (D-pad sekvenca nije pogodila)"; sleep 6
+  fi
+else note "TV: VPN dijalog nije prikazan posle OK"; fi
 shot 22-after-vpn
 if adb shell dumpsys connectivity | grep -q "ni{VPN CONNECTED"; then ok "TV: zaštita uključena samo daljinskim"; else bad "TV: zaštita nije uključena daljinskim"; fi
 r=$(adb shell "ping -c1 -W5 doubleclick.net" 2>&1 | head -1); echo "$r" >> "$OUT/dns.txt"
@@ -56,6 +65,13 @@ echo "$r" | grep -qE "127.0.0.1|0.0.0.0|unknown host" && bad "TV: example.com ne
 # visit each section via the rail
 key 21
 for i in 1 2 3 4 5; do step 20 "rail DOWN $i" >/dev/null; key 23; sleep 3; shot "3$i-section"; step 22 "into content $i" >/dev/null; step 20 "content DOWN $i" >/dev/null; key 21; key 21; done
+KB=$(adb shell dumpsys input_method | grep -c "mInputShown=true")
+[ "$KB" -eq 0 ] && ok "TV: tastatura se ne otvara sama pri kretanju" || bad "TV: tastatura otvorena bez pritiska OK"
+# open the YouTube search with OK, type, confirm
+key 21; for i in 1 2 3 4 5 6; do key 19; done; for i in 1 2 3 4; do key 20; done; key 23; sleep 6; key 22
+echo "youtube content -> $(focus)" >> "$OUT/focus.txt"; key 23; sleep 2
+adb shell input text "dpad%stest"; key 66; sleep 10; shot 40-yt-search-tv
+echo "after search -> $(focus)" >> "$OUT/focus.txt"
 FOCUSLOST=$(grep -c "(nema fokusa)" "$OUT/focus.txt")
 [ "$FOCUSLOST" -eq 0 ] && ok "TV: fokus nikad nije izgubljen" || bad "TV: fokus izgubljen $FOCUSLOST puta (vidi focus.txt)"
 

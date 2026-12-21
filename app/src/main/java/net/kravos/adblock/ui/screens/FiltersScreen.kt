@@ -17,7 +17,7 @@ import androidx.compose.material3.FilterChip
 import androidx.compose.material3.Icon
 import androidx.compose.material3.IconButton
 import androidx.compose.material3.MaterialTheme
-import androidx.compose.material3.OutlinedTextField
+import net.kravos.adblock.ui.components.KTextField
 import androidx.compose.material3.Switch
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
@@ -125,9 +125,9 @@ private fun ListsTab() {
         }
 
         SectionTitle("Dodaj svoju listu")
-        OutlinedTextField(newName, { newName = it }, label = { Text("Naziv") }, singleLine = true, modifier = Modifier.fillMaxWidth())
+        KTextField(newName, { newName = it }, label = { Text("Naziv") }, singleLine = true, modifier = Modifier.fillMaxWidth())
         Spacer(Modifier.height(6.dp))
-        OutlinedTextField(
+        KTextField(
             newUrl, { newUrl = it }, label = { Text("URL liste (hosts, domeni ili AdGuard format)") },
             singleLine = true, keyboardOptions = androidx.compose.foundation.text.KeyboardOptions(keyboardType = KeyboardType.Uri),
             modifier = Modifier.fillMaxWidth(),
@@ -166,7 +166,7 @@ private fun RulesTab() {
             style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant,
         )
         Spacer(Modifier.height(8.dp))
-        OutlinedTextField(
+        KTextField(
             text, { text = it; saved = false }, modifier = Modifier.fillMaxWidth().height(260.dp),
             placeholder = { Text("||reklame.example^") },
         )

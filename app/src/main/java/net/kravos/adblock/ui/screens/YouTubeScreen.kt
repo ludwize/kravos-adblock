@@ -29,7 +29,7 @@ import androidx.compose.material3.CircularProgressIndicator
 import androidx.compose.material3.Icon
 import androidx.compose.material3.IconButton
 import androidx.compose.material3.MaterialTheme
-import androidx.compose.material3.OutlinedTextField
+import net.kravos.adblock.ui.components.KTextField
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.DisposableEffect
@@ -115,7 +115,7 @@ private fun YtBrowse(onPlay: (Vid) -> Unit) {
     Column(Modifier.fillMaxSize().padding(horizontal = 16.dp)) {
         Text("YouTube bez reklama", style = MaterialTheme.typography.titleLarge, modifier = Modifier.padding(top = 12.dp))
         Row(Modifier.padding(vertical = 8.dp), verticalAlignment = Alignment.CenterVertically) {
-            OutlinedTextField(
+            KTextField(
                 query, { query = it }, modifier = Modifier.weight(1f), singleLine = true, label = { Text("Pretraži") },
                 keyboardOptions = KeyboardOptions(imeAction = ImeAction.Search),
                 keyboardActions = KeyboardActions(onSearch = { load(query) }),

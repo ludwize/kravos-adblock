@@ -16,7 +16,7 @@ import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.lazy.items
 import androidx.compose.material3.AlertDialog
 import androidx.compose.material3.MaterialTheme
-import androidx.compose.material3.OutlinedTextField
+import net.kravos.adblock.ui.components.KTextField
 import androidx.compose.material3.RadioButton
 import androidx.compose.material3.Text
 import androidx.compose.material3.TextButton
@@ -77,7 +77,7 @@ fun AppsScreen() {
             style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant,
             modifier = Modifier.padding(vertical = 6.dp),
         )
-        OutlinedTextField(q, { q = it }, label = { Text("Pretraga") }, singleLine = true, modifier = Modifier.fillMaxWidth())
+        KTextField(q, { q = it }, label = { Text("Pretraga") }, singleLine = true, modifier = Modifier.fillMaxWidth())
         LazyColumn(Modifier.fillMaxSize().padding(top = 8.dp), verticalArrangement = Arrangement.spacedBy(6.dp)) {
             items(list, key = { it.pkg }) { a ->
                 val r = rules[a.pkg] ?: AppRule.FILTER
