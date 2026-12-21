@@ -92,7 +92,7 @@ expect_allowed github.com "osnovno"
 
 if [ -n "$OLD" ]; then
   go_tab "Podešavanja"; scroll; scroll; scroll
-  tap_text "Proveri"; sleep 6
+  for t in 1 2 3; do tap_text "Proveri"; sleep 8; has_text "Preuzmi i instaliraj" && break; sleep 20; done
   shot 06-update-check
   if tap_text "Preuzmi i instaliraj"; then
     sleep 25; shot 07-installer
@@ -162,7 +162,7 @@ if [ -n "$CHROME" ]; then
   go_tab "Aplikacije"; sleep 3
   tap_text "Pretraga" && adb shell input text "Chrome"; sleep 3
   hide_kb
-  if tap_text "Chrome"; then
+  if tap_text "Chrome" 1; then
     tap_text "Blokiraj mrežu"; tap_text "Zatvori"
     shot 31-apps-chrome-blocked
     adb shell am start -a android.intent.action.VIEW -d https://www.wikipedia.org com.android.chrome >/dev/null 2>&1
@@ -171,7 +171,7 @@ if [ -n "$CHROME" ]; then
     go_tab "Dnevnik"; tap_text "Blokirano"; sleep 2; shot 33-log-blocked
     if has_text "Chrome · "; then ok "firewall: Chrome upiti blokirani"; else bad "firewall: nema blokiranih Chrome upita u dnevniku"; fi
     # undo
-    go_tab "Aplikacije"; sleep 2; tap_text "Chrome" && tap_text "Filtriraj" && tap_text "Zatvori"
+    go_tab "Aplikacije"; sleep 2; tap_text "Chrome" 1 && tap_text "Filtriraj" && tap_text "Zatvori"
   else bad "firewall: Chrome nije u listi"; fi
 else note "firewall: Chrome nije instaliran na emulatoru"; fi
 
@@ -184,7 +184,7 @@ if tap_text "||reklame.example^"; then
   hide_kb
   tap_text "Sačuvaj"; sleep 3; shot 23-rules
   expect_blocked example.org "moje pravilo (blokiraj)"
-  expect_allowed stats.doubleclick.net "moje pravilo (dozvoli)"
+  expect_allowed googleads.g.doubleclick.net "moje pravilo (dozvoli)"
 else bad "moja pravila: polje nije nađeno"; fi
 
 #################### 8. YouTube: list, search, play, SponsorBlock
@@ -220,7 +220,11 @@ note "memorija: $(adb shell dumpsys meminfo $PKG | grep -E 'TOTAL PSS|TOTAL:' | 
 #################### 10. reboot: shield must come back on its own
 adb shell cat /data/data/$PKG/shared_prefs/adblock.xml > "$OUT/prefs-before-reboot.xml" 2>&1
 adb logcat -d | grep -E "Stit|kravos|Vpn" | tail -200 > "$OUT/log-before-reboot.txt"
-adb reboot
+adb shell appops get $PKG ACTIVATE_VPN > "$OUT/appops-before.txt" 2>&1
+adb shell appops write-settings
+sleep 2
+adb shell svc power reboot || adb reboot
+sleep 20
 adb wait-for-device
 for i in $(seq 1 60); do [ "$(adb shell getprop sys.boot_completed | tr -d '\r')" = "1" ] && break; sleep 3; done
 sleep 45
@@ -229,6 +233,7 @@ if vpn_up; then ok "posle restarta zaštita je uključena"; else bad "posle rest
 expect_blocked tpc.googlesyndication.com "posle restarta"
 adb exec-out screencap -p > "$OUT/90-after-reboot.png"
 adb shell cat /data/data/$PKG/shared_prefs/adblock.xml > "$OUT/prefs-after-reboot.xml" 2>&1
+adb shell appops get $PKG ACTIVATE_VPN > "$OUT/appops-after.txt" 2>&1
 adb logcat -d | grep -E "Stit|kravos|Vpn|BootReceiver" | tail -200 > "$OUT/log-after-reboot.txt"
 
 #################### wrap up

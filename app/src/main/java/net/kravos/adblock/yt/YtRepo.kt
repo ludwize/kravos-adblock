@@ -80,6 +80,23 @@ object YtRepo {
         StreamInfo.getInfo(url)
     }
 
+    /** Turns extractor failures into something readable. */
+    fun friendlyError(e: Throwable): String {
+        val name = e.javaClass.simpleName
+        val m = e.message ?: ""
+        return when {
+            name.contains("NotBot") || m.contains("not a bot", true) ->
+                "YouTube trenutno traži prijavu sa ove mreže (privremena blokada IP adrese). Probaj kasnije ili preko druge mreže (npr. mobilni podaci)."
+            name.contains("AgeRestricted") -> "Video je ograničen po godinama i ne može bez prijave."
+            name.contains("Geographic") -> "Video nije dostupan u ovoj zemlji."
+            name.contains("Private") -> "Video je privatan."
+            name.contains("Paid") || name.contains("Premium") -> "Video je samo za pretplatnike."
+            name.contains("ContentNotAvailable") -> "Video nije dostupan."
+            e is java.io.IOException -> "Nema veze sa YouTube-om. Proveri internet."
+            else -> m.take(200).ifBlank { name }
+        }
+    }
+
     fun videoId(url: String): String? {
         val u = Uri.parse(url)
         return u.getQueryParameter("v") ?: u.lastPathSegment
