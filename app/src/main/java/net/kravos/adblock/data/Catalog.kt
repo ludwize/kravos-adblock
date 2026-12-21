@@ -15,7 +15,7 @@ object Catalog {
     val builtin = listOf(
         ListDef("adguard", "AdGuard DNS filter", "Reklame i trackeri; osnova, najmanje lažnih blokada", "https://adguardteam.github.io/AdGuardSDNSFilter/Filters/filter.txt", true),
         ListDef("hagezi_pro", "HaGeZi Pro", "Reklame, trackeri, malver; ravnoteža blokiranja i kompatibilnosti", HAGEZI + "pro.txt", true),
-        ListDef("hagezi_tif", "HaGeZi Pretnje", "Malver, phishing, prevare (threat intelligence)", HAGEZI + "tif.txt", true),
+        ListDef("hagezi_tif", "HaGeZi Pretnje (velika, ~18 MB)", "Malver, phishing, prevare; ~880 000 domena, više RAM-a i prvo preuzimanje", HAGEZI + "tif.txt", false),
         ListDef("hagezi_popup", "HaGeZi Pop-up reklame", "Agresivne pop-up i redirect reklame", HAGEZI + "popupads.txt", false),
         ListDef("hagezi_proplus", "HaGeZi Pro++", "Agresivnije od Pro; može nešto da pokvari", HAGEZI + "pro.plus.txt", false),
         ListDef("peter_lowe", "Peter Lowe", "Klasična lista reklamnih servera, mala", "https://pgl.yoyo.org/adservers/serverlist.php?hostformat=hosts&showintro=0&mimetype=plaintext", false),

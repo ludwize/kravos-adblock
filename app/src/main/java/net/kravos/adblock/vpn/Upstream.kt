@@ -6,7 +6,7 @@ import android.net.Network
 import android.net.NetworkCapabilities
 import android.net.NetworkRequest
 import net.kravos.adblock.data.Prefs
-import okhttp3.Dns
+import okhttp3.Dns as OkDns
 import okhttp3.MediaType.Companion.toMediaType
 import okhttp3.OkHttpClient
 import okhttp3.Protocol
@@ -97,8 +97,8 @@ class Resolver(private val prefs: Prefs, private val nets: NetTracker) {
         .readTimeout(5, TimeUnit.SECONDS)
         .callTimeout(7, TimeUnit.SECONDS)
         .connectionPool(okhttp3.ConnectionPool(2, 3, TimeUnit.MINUTES))
-        .dns(object : Dns {
-            override fun lookup(hostname: String): List<InetAddress> = bootstrap[hostname] ?: Dns.SYSTEM.lookup(hostname)
+        .dns(object : OkDns {
+            override fun lookup(hostname: String): List<InetAddress> = bootstrap[hostname] ?: OkDns.SYSTEM.lookup(hostname)
         })
         .build()
 
