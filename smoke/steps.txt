@@ -42,3 +42,25 @@ not found: Provajder
 not found: Provajder
 shot 52-settings-dns
 tapped Aplikacije
+tapped Pretraga
+tapped Chrome
+not found: Blokiraj mrežu
+not found: Zatvori
+shot 31-apps-chrome-blocked
+shot 32-chrome
+tapped Dnevnik
+not found: Blokirano
+shot 33-log-blocked
+tapped Aplikacije
+tapped Chrome
+not found: Filtriraj
+tapped Filteri
+not found: Moja pravila
+not found: ||reklame.example^
+tapped YouTube
+shot 40-youtube
+not found: Pretraži
+shot 41-yt-search
+tapped first video
+shot 42-yt-playing
+shot 43-yt-playing-later

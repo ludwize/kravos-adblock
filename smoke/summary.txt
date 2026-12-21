@@ -1,19 +1,30 @@
-INFO  instalirana stara verzija versionCode=7
+INFO  instalirana stara verzija versionCode=9
 PASS  VPN se uključuje
 PASS  osnovno: doubleclick.net blokiran (127.0.0.1)
 PASS  osnovno: pagead2.googlesyndication.com blokiran (127.0.0.1)
 PASS  osnovno: example.com radi (104.20.23.154)
-PASS  osnovno: github.com radi (40.121.125.32)
-PASS  samoažuriranje: versionCode=7 -> versionCode=9
+PASS  osnovno: github.com radi (140.82.114.3)
+PASS  samoažuriranje: versionCode=9 -> versionCode=10
 PASS  zaštita se sama vratila posle ažuriranja
 PASS  posle ažuriranja: securepubads.g.doubleclick.net blokiran (127.0.0.1)
-INFO  testirana verzija versionCode=9
+INFO  testirana verzija versionCode=10
 PASS  posle preuzimanja listi: adnxs.com blokiran (127.0.0.1)
-PASS  pauza (reklame prolaze): googleadservices.com radi (172.253.62.154)
+PASS  pauza (reklame prolaze): googleadservices.com radi (142.251.32.2)
 PASS  nastavak posle pauze: adservice.google.com blokiran (127.0.0.1)
 PASS  Quad9 DoT: wikipedia.org radi (208.80.154.224)
 PASS  Quad9 DoT: ad.doubleclick.net blokiran (127.0.0.1)
 PASS  Quad9 UDP: mozilla.org radi (35.190.14.201)
-PASS  Quad9 DoH: debian.org radi (151.101.2.132)
+PASS  Quad9 DoH: debian.org radi (151.101.130.132)
 PASS  Mullvad DoH: kernel.org radi (172.105.4.254)
-PASS  Cloudflare DoH: python.org radi (151.101.128.223)
+PASS  Cloudflare DoH: python.org radi (151.101.0.223)
+PASS  firewall: Chrome upiti blokirani
+FAIL  moja pravila: polje nije nađeno
+PASS  YouTube lista se učitava
+FAIL  YouTube: izvlačenje nije uspelo
+FAIL  YouTube: reprodukcija ne ide
+INFO  SponsorBlock: nije bilo preskakanja u prvih 60 s
+INFO  CPU u mirovanju: 0 tikova za 120 s (100 tikova = 1 s procesora)
+INFO  memorija:  TOTAL PSS: 48763 TOTAL RSS: 158444 TOTAL SWAP PSS: 406
+FAIL  posle restarta zaštita NIJE uključena
+FAIL  posle restarta: tpc.googlesyndication.com NIJE blokiran (142.250.125.132)
+PASS  bez rušenja
