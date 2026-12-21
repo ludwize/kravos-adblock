@@ -35,8 +35,10 @@ tapped Quad9 (malver filter)
 tapped Protokol
 tapped DNS over TLS
 tapped Protokol
-not found: Obični UDP
+tapped ~Obični UDP
 tapped Protokol
-not found: DNS over HTTPS
+tapped ~DNS over HTTPS
 not found: Provajder
 not found: Provajder
+shot 52-settings-dns
+tapped Aplikacije

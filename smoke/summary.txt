@@ -1,18 +1,19 @@
-INFO  instalirana stara verzija versionCode=6
+INFO  instalirana stara verzija versionCode=7
 PASS  VPN se uključuje
 PASS  osnovno: doubleclick.net blokiran (127.0.0.1)
 PASS  osnovno: pagead2.googlesyndication.com blokiran (127.0.0.1)
 PASS  osnovno: example.com radi (104.20.23.154)
-PASS  osnovno: github.com radi (20.29.134.23)
-PASS  samoažuriranje: versionCode=6 -> versionCode=7
+PASS  osnovno: github.com radi (40.121.125.32)
+PASS  samoažuriranje: versionCode=7 -> versionCode=9
 PASS  zaštita se sama vratila posle ažuriranja
 PASS  posle ažuriranja: securepubads.g.doubleclick.net blokiran (127.0.0.1)
-INFO  testirana verzija versionCode=7
-FAIL  posle preuzimanja listi: ads.google.com NIJE blokiran (142.251.34.206)
-PASS  pauza (reklame prolaze): googleadservices.com radi (142.251.33.194)
+INFO  testirana verzija versionCode=9
+PASS  posle preuzimanja listi: adnxs.com blokiran (127.0.0.1)
+PASS  pauza (reklame prolaze): googleadservices.com radi (172.253.62.154)
 PASS  nastavak posle pauze: adservice.google.com blokiran (127.0.0.1)
-PASS  Quad9 DoT: wikipedia.org radi (198.35.26.224)
+PASS  Quad9 DoT: wikipedia.org radi (208.80.154.224)
 PASS  Quad9 DoT: ad.doubleclick.net blokiran (127.0.0.1)
 PASS  Quad9 UDP: mozilla.org radi (35.190.14.201)
 PASS  Quad9 DoH: debian.org radi (151.101.2.132)
 PASS  Mullvad DoH: kernel.org radi (172.105.4.254)
+PASS  Cloudflare DoH: python.org radi (151.101.128.223)
