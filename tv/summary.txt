@@ -1,9 +1,11 @@
 PASS  TV: vidljiva u TV launcheru
-FAIL  TV: početni fokus je 'Zaštita', ne dugme
-INFO  TV: VPN dijalog nije prikazan posle OK
+PASS  TV: dugme za uključivanje ima fokus odmah
+PASS  TV: desno iz menija vodi pravo na dugme
+INFO  TV: sistemski VPN dijalog postoji
+INFO  TV: OK u VPN dijalogu pritisnut dodirom (D-pad sekvenca nije pogodila)
 FAIL  TV: zaštita nije uključena daljinskim
-FAIL  TV: doubleclick.net nije blokiran
+PASS  TV: doubleclick.net blokiran
 PASS  TV: example.com radi
 PASS  TV: tastatura se ne otvara sama pri kretanju
-FAIL  TV: fokus izgubljen 1 puta (vidi focus.txt)
-FAIL  TV: rušenje
+PASS  TV: fokus nikad nije izgubljen
+PASS  TV: bez rušenja
