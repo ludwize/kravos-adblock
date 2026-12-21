@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='utf-8' standalone='yes' ?>
+<map>
+    <string name="protocol">doh</string>
+    <string name="upstream">quad9</string>
+    <string name="appRules">{}</string>
+    <string name="userRules">||example.org^&#10;@@||doubleclick.net^</string>
+    <long name="pausedUntil" value="0" />
+    <boolean name="vpnWanted" value="true" />
+</map>

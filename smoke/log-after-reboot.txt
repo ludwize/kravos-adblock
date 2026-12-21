@@ -1,0 +1,36 @@
+12-21 14:57:46.648   512   512 D SystemServerTiming: StartVpnManagerService
+12-21 14:57:46.649   512   512 D VpnManagerService: VpnManagerService starting up
+12-21 14:57:46.649   512   512 V SystemServerTiming: StartVpnManagerService took to complete: 1ms
+12-21 14:57:47.322   512   536 D SystemServerTimingAsync: InitThreadPoolExec:Update app-ops uidState in case package net.kravos.adblock changed
+12-21 14:57:47.322   512   536 D SystemServerInitThreadPool: Started executing Update app-ops uidState in case package net.kravos.adblock changed
+12-21 14:57:47.323   512   536 D SystemServerInitThreadPool: Finished executing Update app-ops uidState in case package net.kravos.adblock changed
+12-21 14:57:47.323   512   536 V SystemServerTimingAsync: InitThreadPoolExec:Update app-ops uidState in case package net.kravos.adblock changed took to complete: 1ms
+12-21 14:57:47.626   512   512 D SystemServerTiming: MakeVpnManagerServiceReady
+12-21 14:57:47.627   512   512 V SystemServerTiming: MakeVpnManagerServiceReady took to complete: 1ms
+12-21 14:57:48.170   512   512 V StorageManagerService: Package net.kravos.adblock does not have legacy storage
+12-21 14:57:49.059   512   648 D ConnectivityService: Got NetworkProvider Messenger for VpnNetworkProvider:0
+12-21 14:57:55.224   512  1775 I BootReceiver: Copying /sys/fs/pstore/console-ramoops-0 to DropBox (SYSTEM_LAST_KMSG)
+12-21 14:57:55.268   512  1775 I BootReceiver: Copying audit failures to DropBox
+12-21 14:57:55.280   512  1775 I BootReceiver: Copied 0 worth of audits to DropBox
+12-21 14:57:55.299   512  1775 I BootReceiver: Checking for fsck errors
+12-21 14:57:55.302   512  1775 I BootReceiver: fs_stat, partition:vdc stat:0x3
+12-21 14:57:55.672   512   541 I ActivityManager: Start proc 1968:com.google.android.dialer/u0a128 for broadcast {com.google.android.dialer/com.android.dialer.bootreceiver.DialerBootReceiver}
+12-21 14:57:56.643  1968  1968 I DialerDialerBootReceiver: com.android.dialer.bootreceiver.DialerBootReceiver.onReceive:29 received ACTION_BOOT_COMPLETED
+12-21 14:57:56.829  1197  1230 I Launcher.IconCache: Database bulk icon loading failed, using fallback bulk icon loading for: ComponentInfo{net.kravos.adblock/net.kravos.adblock.ui.MainActivity}
+12-21 14:57:59.453   512   648 W ContextImpl: Calling a method in the system process without a qualified user: android.app.ContextImpl.sendStickyBroadcast:1626 android.net.connectivity.com.android.server.ConnectivityService.sendStickyBroadcast:3278 android.net.connectivity.com.android.server.ConnectivityService.sendLegacyNetworkBroadcast:10154 android.net.connectivity.com.android.server.ConnectivityService$LegacyTypeTracker.remove:1165 android.net.connectivity.com.android.server.ConnectivityService.updateLegacyTypeTrackerAndVpnLockdownForRematch:9643 
+12-21 14:58:05.228  3410  3410 I RkpdBootReceiver: Caught boot intent, waking up.
+12-21 14:58:05.230  3410  3410 I RkpdBootReceiver: Queueing a one-time provisioning job for widevine provisioning.
+12-21 14:58:05.456   512   541 I ActivityManager: Start proc 3513:net.kravos.adblock/u0a192 for broadcast {net.kravos.adblock/net.kravos.adblock.vpn.BootReceiver}
+12-21 14:58:05.463  3513  3513 I .kravos.adblock: Using CollectorTypeCC GC.
+12-21 14:58:05.468  3513  3513 W .kravos.adblock: Unexpected CPU variant for x86: x86_64.
+12-21 14:58:05.468  3513  3513 W .kravos.adblock: Known variants: atom, sandybridge, silvermont, goldmont, goldmont-plus, tremont, kabylake, default
+12-21 14:58:05.470  3513  3513 E .kravos.adblock: Not starting debugger since process cannot load the jdwp agent.
+12-21 14:58:05.563  3513  3513 D nativeloader: Configuring clns-6 for other apk /data/app/~~wZmduW_uv19oTXogn-0xBw==/net.kravos.adblock-TV-zZGcgWIMxoqyWw1zufA==/base.apk. target_sdk_version=35, uses_libraries=, library_path=/data/app/~~wZmduW_uv19oTXogn-0xBw==/net.kravos.adblock-TV-zZGcgWIMxoqyWw1zufA==/lib/x86_64:/data/app/~~wZmduW_uv19oTXogn-0xBw==/net.kravos.adblock-TV-zZGcgWIMxoqyWw1zufA==/base.apk!/lib/x86_64, permitted_path=/data:/mnt/expand:/data/user/0/net.kravos.adblock
+12-21 14:58:05.590  3513  3513 V GraphicsEnvironment: ANGLE GameManagerService for net.kravos.adblock: false
+12-21 14:58:05.590  3513  3513 V GraphicsEnvironment: net.kravos.adblock is not listed in per-application setting
+12-21 14:58:05.686  3513  3513 I Stit    : boot: action=android.intent.action.BOOT_COMPLETED autoStart=true wanted=true consent=false
+12-21 14:58:05.714  3513  3513 D WM-RescheduleReceiver: Received intent Intent { act=android.intent.action.BOOT_COMPLETED flg=0x89000010 cmp=net.kravos.adblock/androidx.work.impl.background.systemalarm.RescheduleReceiver (has extras) }
+12-21 14:58:05.813   512   847 E JobScheduler.JobStatus: App net.kravos.adblock became active but still in NEVER bucket
+12-21 14:58:05.897   512   697 E JobScheduler.JobStatus: App net.kravos.adblock became active but still in NEVER bucket
+12-21 14:58:10.734  3513  3953 D ProfileInstaller: Skipping profile installation for net.kravos.adblock
+12-21 14:58:35.717   512   594 D ActivityManager: freezing 3513 net.kravos.adblock

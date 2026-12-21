@@ -1,15 +1,16 @@
 doubleclick.net -> PING doubleclick.net (127.0.0.1) 56(84) bytes of data.
 pagead2.googlesyndication.com -> PING pagead2.googlesyndication.com (127.0.0.1) 56(84) bytes of data.
-example.com -> PING example.com (104.20.23.154) 56(84) bytes of data.
-github.com -> PING github.com (140.82.114.3) 56(84) bytes of data.
-securepubads.g.doubleclick.net -> PING securepubads.g.doubleclick.net (127.0.0.1) 56(84) bytes of data.
+example.com -> PING example.com (172.66.147.243) 56(84) bytes of data.
+github.com -> PING github.com (48.200.82.112) 56(84) bytes of data.
 adnxs.com -> PING adnxs.com (127.0.0.1) 56(84) bytes of data.
-googleadservices.com -> PING googleadservices.com (142.251.32.2) 56(84) bytes of data.
+googleadservices.com -> PING googleadservices.com (142.251.34.194) 56(84) bytes of data.
 adservice.google.com -> PING adservice.google.com (127.0.0.1) 56(84) bytes of data.
-wikipedia.org -> PING wikipedia.org (208.80.154.224) 56(84) bytes of data.
+wikipedia.org -> PING wikipedia.org (198.35.26.224) 56(84) bytes of data.
 ad.doubleclick.net -> PING ad.doubleclick.net (127.0.0.1) 56(84) bytes of data.
 mozilla.org -> PING mozilla.org (35.190.14.201) 56(84) bytes of data.
-debian.org -> PING debian.org (151.101.130.132) 56(84) bytes of data.
+debian.org -> PING debian.org (151.101.194.132) 56(84) bytes of data.
 kernel.org -> PING kernel.org (172.105.4.254) 56(84) bytes of data.
-python.org -> PING python.org (151.101.0.223) 56(84) bytes of data.
-tpc.googlesyndication.com -> PING tpc.googlesyndication.com (142.250.125.132) 56(84) bytes of data.
+python.org -> PING python.org (151.101.192.223) 56(84) bytes of data.
+example.org -> PING example.org (127.0.0.1) 56(84) bytes of data.
+stats.doubleclick.net -> ping: unknown host stats.doubleclick.net
+tpc.googlesyndication.com -> PING tpc.googlesyndication.com (142.250.73.129) 56(84) bytes of data.

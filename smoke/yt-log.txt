@@ -1,0 +1,28 @@
+--------- beginning of main
+12-21 14:54:20.532  6102  6102 E StitYT  : extract failed
+12-21 14:54:20.532  6102  6102 E StitYT  : org.schabi.newpipe.extractor.exceptions.SignInConfirmNotBotException: YouTube probably temporarily blocked anonymous watch access with this IP , got error LOGIN_REQUIRED: "Sign in to confirm that you're not a bot"
+12-21 14:54:20.532  6102  6102 E StitYT  : 	at org.schabi.newpipe.extractor.services.youtube.extractors.YoutubeStreamExtractor.checkPlayabilityStatus(Unknown Source:89)
+12-21 14:54:20.532  6102  6102 E StitYT  : 	at org.schabi.newpipe.extractor.services.youtube.extractors.YoutubeStreamExtractor.fetchAndroidClient(Unknown Source:29)
+12-21 14:54:20.532  6102  6102 E StitYT  : 	at org.schabi.newpipe.extractor.services.youtube.extractors.YoutubeStreamExtractor.onFetchPage(Unknown Source:29)
+12-21 14:54:20.532  6102  6102 E StitYT  : 	at org.schabi.newpipe.extractor.Extractor.fetchPage(Unknown Source:21)
+12-21 14:54:20.532  6102  6102 E StitYT  : 	at org.schabi.newpipe.extractor.stream.StreamInfo.getInfo(SourceFile:6)
+12-21 14:54:20.532  6102  6102 E StitYT  : 	at org.schabi.newpipe.extractor.stream.StreamInfo.getInfo(SourceFile:4)
+12-21 14:54:20.532  6102  6102 E StitYT  : 	at org.schabi.newpipe.extractor.stream.StreamInfo.getInfo(SourceFile:2)
+12-21 14:54:20.532  6102  6102 E StitYT  : 	at q4.h.invokeSuspend(Unknown Source:8)
+12-21 14:54:20.532  6102  6102 E StitYT  : 	at J3.a.resumeWith(Unknown Source:8)
+12-21 14:54:20.532  6102  6102 E StitYT  : 	at a4.B.run(Unknown Source:106)
+12-21 14:54:20.532  6102  6102 E StitYT  : 	at U2.a.run(Unknown Source:10)
+12-21 14:54:20.532  6102  6102 E StitYT  : 	at h4.j.run(Unknown Source:2)
+12-21 14:54:20.532  6102  6102 E StitYT  : 	at h4.a.run(Unknown Source:92)
+12-21 14:54:24.553  6102  6102 I StitYT  : state=1 playing=false pos=0 size=0x0
+12-21 14:54:29.553  6102  6102 I StitYT  : state=1 playing=false pos=0 size=0x0
+12-21 14:54:34.554  6102  6102 I StitYT  : state=1 playing=false pos=0 size=0x0
+12-21 14:54:39.554  6102  6102 I StitYT  : state=1 playing=false pos=0 size=0x0
+12-21 14:54:44.554  6102  6102 I StitYT  : state=1 playing=false pos=0 size=0x0
+12-21 14:54:49.555  6102  6102 I StitYT  : state=1 playing=false pos=0 size=0x0
+12-21 14:54:54.555  6102  6102 I StitYT  : state=1 playing=false pos=0 size=0x0
+12-21 14:54:59.556  6102  6102 I StitYT  : state=1 playing=false pos=0 size=0x0
+12-21 14:55:04.556  6102  6102 I StitYT  : state=1 playing=false pos=0 size=0x0
+12-21 14:55:09.557  6102  6102 I StitYT  : state=1 playing=false pos=0 size=0x0
+12-21 14:55:14.557  6102  6102 I StitYT  : state=1 playing=false pos=0 size=0x0
+12-21 14:55:19.558  6102  6102 I StitYT  : state=1 playing=false pos=0 size=0x0
