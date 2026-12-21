@@ -1,0 +1,25 @@
+shot 01-home-off
+tapped Allow
+tapped Uključi/isključi
+shot 02-vpn-dialog
+tapped OK
+shot 03-home-on
+shot 04-home-after-dns
+shot 05-home-scroll
+not found: Dnevnik
+shot 10-log
+not found: Filteri
+shot 20-filters
+not found: Ažuriraj
+shot 21-filters-updated
+shot 22-filters-scroll
+not found: Moja pravila
+shot 23-rules
+not found: Aplikacije
+shot 30-apps
+tapped YouTube
+shot 40-youtube
+not found: Zaštita
+not found: Podešavanja
+shot 50-settings
+shot 51-settings-scroll

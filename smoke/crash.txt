@@ -1,0 +1,41 @@
+21039:12-21 12:52:06.965  3003  4819 E AndroidRuntime: FATAL EXCEPTION: pool-3-thread-2
+21040-12-21 12:52:06.965  3003  4819 E AndroidRuntime: Process: net.kravos.adblock, PID: 3003
+21041-12-21 12:52:06.965  3003  4819 E AndroidRuntime: java.lang.ArrayIndexOutOfBoundsException: src.length=33 srcPos=12 dst.length=77 dstPos=12 length=49
+21042-12-21 12:52:06.965  3003  4819 E AndroidRuntime: 	at java.lang.System.arraycopy(Native Method)
+21043-12-21 12:52:06.965  3003  4819 E AndroidRuntime: 	at net.kravos.adblock.vpn.Dns.build(Unknown Source:34)
+21044-12-21 12:52:06.965  3003  4819 E AndroidRuntime: 	at net.kravos.adblock.vpn.Dns.blocked(Unknown Source:67)
+21045-12-21 12:52:06.965  3003  4819 E AndroidRuntime: 	at net.kravos.adblock.vpn.ShieldService.handle(Unknown Source:674)
+21046-12-21 12:52:06.965  3003  4819 E AndroidRuntime: 	at net.kravos.adblock.vpn.ShieldService.startShield$lambda$5$lambda$4(Unknown Source:0)
+21047-12-21 12:52:06.965  3003  4819 E AndroidRuntime: 	at net.kravos.adblock.vpn.ShieldService.b(Unknown Source:0)
+21048-12-21 12:52:06.965  3003  4819 E AndroidRuntime: 	at B1.f.run(Unknown Source:68)
+21049-12-21 12:52:06.965  3003  4819 E AndroidRuntime: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
+21050-12-21 12:52:06.965  3003  4819 E AndroidRuntime: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
+21051-12-21 12:52:06.965  3003  4819 E AndroidRuntime: 	at java.lang.Thread.run(Thread.java:1012)
+21052-12-21 12:52:06.968  1479  3572 I Icing   : IndexChimeraService.getServiceInterface callingPackage=com.google.android.googlequicksearchbox componentName=agsa_icing_connection serviceId=33
+21053-12-21 12:52:06.969  1563  4983 W putmethod.latin: Accessing hidden method Lcom/android/org/conscrypt/ConscryptEngineSocket;->setUseSessionTickets(Z)V (max-target-q,core-platform-api, reflection, denied)
+21054-12-21 12:52:06.969  1563  4983 W putmethod.latin: Accessing hidden method Lcom/android/org/conscrypt/OpenSSLSocketImpl;->setUseSessionTickets(Z)V (max-target-q,core-platform-api, reflection, denied)
+21055-12-21 12:52:06.969  1563  4983 W putmethod.latin: Accessing hidden method Lcom/android/org/conscrypt/AbstractConscryptSocket;->setUseSessionTickets(Z)V (max-target-q, reflection, denied)
+21056-12-21 12:52:06.969  1563  4983 W putmethod.latin: Accessing hidden method Lcom/android/org/conscrypt/ConscryptEngineSocket;->setHostname(Ljava/lang/String;)V (max-target-q,core-platform-api, reflection, denied)
+21057-12-21 12:52:06.969  1563  4983 W putmethod.latin: Accessing hidden method Lcom/android/org/conscrypt/OpenSSLSocketImpl;->setHostname(Ljava/lang/String;)V (max-target-q,core-platform-api, reflection, denied)
+21058-12-21 12:52:06.969  1563  4983 W putmethod.latin: Accessing hidden method Lcom/android/org/conscrypt/AbstractConscryptSocket;->setHostname(Ljava/lang/String;)V (max-target-q, reflection, denied)
+21059-12-21 12:52:06.969  1563  4983 W putmethod.latin: Accessing hidden method Lcom/android/org/conscrypt/OpenSSLSocketImpl;->setAlpnProtocols([B)V (max-target-q,core-platform-api, reflection, denied)
+21060-12-21 12:52:06.969  1563  4983 W putmethod.latin: Accessing hidden method Lcom/android/org/conscrypt/AbstractConscryptSocket;->setAlpnProtocols([B)V (max-target-q, reflection, denied)
+21061-12-21 12:52:06.969  1563  4983 W putmethod.latin: Reached maximum number of hidden api access warnings.
+21062-12-21 12:52:06.976  1433  4980 I Fitness : OnPackageChangedOperation got intent: Intent { act=android.intent.action.PACKAGE_CHANGED dat=package: flg=0x45000010 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.PersistentIntentOperationService (has extras) } [CONTEXT service_id=17 ]
+21063-12-21 12:52:06.987  1479  3629 I Icing   : Indexing done com.google.android.gms-apps
+21064-12-21 12:52:06.994  1689  2585 W TimedProcessReaper: Scheduling killing of process to refresh configuration
+21065-12-21 12:52:06.999  1479  3629 W Icing   : No valid account for uploading user actions
+21066-12-21 12:52:07.000  1563  1836 I SP      : Scheduling job with delay of 0s for {m:b:u:l, bg}, 2 candidates
+21067-12-21 12:52:07.013   523  4988 I DropBoxManagerService: add tag=data_app_crash isTagEnabled=true flags=0x2
+21068-12-21 12:52:07.021   523  2649 W JobScheduler: Job didn't exist in JobStore: 3dba0c3 #u0a132/-43 com.google.android.googlequicksearchbox/com.google.android.apps.gsa.tasks.BackgroundTasksJobService
+21069-12-21 12:52:07.027  1689  2598 W TimedProcessReaper: Scheduling killing of process to refresh configuration
+21070-12-21 12:52:07.031  4200  4305 I Bugle   : BroadcastReceiverAsyncWorkTracker: Acknowledging broadcast of bdxy@b985d48
+21071-12-21 12:52:07.032  4200  4347 I Bugle   : BroadcastReceiverAsyncWorkTracker: Acknowledging broadcast of bdxy@b985d48
+21072-12-21 12:52:07.033  4200  4347 I Bugle   : BroadcastReceiverAsyncWorkTracker: Acknowledging broadcast of bdxy@b985d48
+21073-12-21 12:52:07.035  4200  4305 I BuglePhenotype: onReceive for bugle package [CONTEXT package_name="com.google.android.apps.messaging#com.google.android.apps.messaging" ]
+21074-12-21 12:52:07.036  4200  4305 I Bugle   : BroadcastReceiverAsyncWorkTracker: Acknowledging broadcast of com.google.android.apps.messaging.shared.experiments.receiver.BuglePhenotypeBroadcastReceiver@172c88c
+21075-12-21 12:52:07.036  4200  4347 I Bugle   : BroadcastReceiverAsyncWorkTracker: Acknowledging broadcast of bdxy@b985d48
+21076-12-21 12:52:07.043  4200  4200 I PhenotypeBackgroundRecv: Skipping com.google.android.apps.messaging#com.google.android.apps.messaging which doesn't use ProcessStable flags.
+21077-12-21 12:52:07.044  1689  2351 W SearchServiceCore: Abort, client detached.
+21078-12-21 12:52:07.055  1689  2580 I BgTaskExecutorImpl: Starting EXCLUSIVE background task FETCH_CONFIGS_FROM_PHENOTYPE.
+21079-12-21 12:52:07.056  1479  3629 I Icing   : Usage reports ok 0, Failed Usage reports 0, indexed 0, rejected 0

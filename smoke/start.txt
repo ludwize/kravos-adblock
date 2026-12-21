@@ -1,0 +1,7 @@
+Starting: Intent { cmp=net.kravos.adblock/.ui.MainActivity }
+Status: ok
+LaunchState: COLD
+Activity: net.kravos.adblock/.ui.MainActivity
+TotalTime: 3700
+WaitTime: 3801
+Complete

@@ -1,0 +1,6 @@
+ping: unknown host doubleclick.net
+PING pagead2.googlesyndication.com (142.251.155.155) 56(84) bytes of data.
+
+--- pagead2.googlesyndication.com ping statistics ---
+1 packets transmitted, 0 received, 100% packet loss, time 0ms
+
