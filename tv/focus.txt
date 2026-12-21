@@ -1,8 +1,8 @@
-start -> Zaštita
-DOWN 1 -> Dnevnik
-DOWN 2 -> Filteri
-DOWN 3 -> Aplikacije
-DOWN 4 -> YouTube
+start -> Uključi/isključi
+DOWN 1 -> YouTube
+DOWN 2 -> Podešavanja
+DOWN 3 -> Podešavanja
+DOWN 4 -> Podešavanja
 DOWN 5 -> Podešavanja
 DOWN 6 -> Podešavanja
 UP 1 -> YouTube
@@ -11,20 +11,21 @@ UP 3 -> Filteri
 UP 4 -> Dnevnik
 UP 5 -> Zaštita
 UP 6 -> Zaštita
-RIGHT -> Podešavanja
-CENTER (power?) -> Zaštita
+initial -> Zaštita
 rail DOWN 1 -> Dnevnik
 into content 1 -> Sve
 content DOWN 1 -> Filteri
 rail DOWN 2 -> Aplikacije
 into content 2 -> Pretraga
-content DOWN 2 -> Pretraga
-rail DOWN 3 -> Pretraga
-into content 3 -> .
-content DOWN 3 -> .
-rail DOWN 4 -> .
-into content 4 -> .-
-content DOWN 4 -> .-
-rail DOWN 5 -> .-
-into content 5 -> .-
-content DOWN 5 -> .-
+content DOWN 2 -> Android TV Remote Service
+rail DOWN 3 -> YouTube
+into content 3 -> Add app to favorites
+content DOWN 3 -> Add app to favorites
+rail DOWN 4 -> Add app to favorites
+into content 4 -> Play Store
+content DOWN 4 -> Settings
+rail DOWN 5 -> YouTube
+into content 5 -> YouTube
+content DOWN 5 -> YouTube
+youtube content -> (nema fokusa)
+after search -> android.webkit.WebView
