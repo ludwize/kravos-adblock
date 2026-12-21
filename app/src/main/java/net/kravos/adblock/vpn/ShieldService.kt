@@ -85,15 +85,23 @@ class ShieldService : VpnService() {
     private val pkgCache = HashMap<Int, String?>()
     private var lastNotif = 0L
 
+    @Volatile private var shuttingDown = false
+    private val shutdownRx = object : android.content.BroadcastReceiver() {
+        override fun onReceive(c: android.content.Context, i: Intent) { shuttingDown = true; Log.i(Http.TAG, "device shutdown") }
+    }
+
     override fun onCreate() {
         super.onCreate()
         app = application as App
         cm = getSystemService(ConnectivityManager::class.java)
+        val f = android.content.IntentFilter().apply { addAction(Intent.ACTION_SHUTDOWN); addAction("android.intent.action.REBOOT") }
+        if (Build.VERSION.SDK_INT >= 33) registerReceiver(shutdownRx, f, RECEIVER_EXPORTED) else @Suppress("UnspecifiedRegisterReceiverFlag") registerReceiver(shutdownRx, f)
     }
 
     override fun onStartCommand(intent: Intent?, flags: Int, startId: Int): Int {
         when (intent?.action) {
             ACTION_STOP -> {
+                Log.i(Http.TAG, "stop requested")
                 app.prefs.vpnWanted.value = false
                 shutdown()
                 return START_NOT_STICKY
@@ -124,6 +132,7 @@ class ShieldService : VpnService() {
         }
         if (alive) return
         if (prepare(this) != null) { // consent was revoked
+            Log.i(Http.TAG, "no VPN consent")
             app.prefs.vpnWanted.value = false
             shutdown()
             return
@@ -290,12 +299,16 @@ class ShieldService : VpnService() {
     }
 
     override fun onRevoke() {
-        app.prefs.vpnWanted.value = false
+        Log.i(Http.TAG, "onRevoke shuttingDown=$shuttingDown")
+        // A power-off also tears the VPN down; only a real revoke (another VPN, user disconnect) forgets the wish.
+        if (!shuttingDown) app.prefs.vpnWanted.value = false
         shutdown()
         super.onRevoke()
     }
 
     override fun onDestroy() {
+        runCatching { unregisterReceiver(shutdownRx) }
+        Log.i(Http.TAG, "service destroyed wanted=${app.prefs.vpnWanted.value}")
         alive = false
         running.value = false
         runCatching { tun?.close() }

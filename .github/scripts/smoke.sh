@@ -43,6 +43,7 @@ PY
   else echo "not found: $1" >> "$OUT/steps.txt"; sleep 1; return 1; fi
 }
 has_text() { dump; grep -q -- "$1" "$OUT/ui.xml"; }
+hide_kb() { if adb shell dumpsys input_method | grep -q "mInputShown=true"; then adb shell input keyevent 4; sleep 1; fi; }
 
 SIZE=$(adb shell wm size | grep -oE '[0-9]+x[0-9]+' | tail -1)
 W=${SIZE%x*}; H=${SIZE#*x}
@@ -59,7 +60,7 @@ expect_allowed() { local a; a=$(resolve "$1"); case "$a" in none|0.0.0.0|127.0.0
 vpn_up() { adb shell dumpsys connectivity 2>/dev/null | grep -q "ni{VPN CONNECTED"; }
 version() { adb shell dumpsys package $PKG | grep -oE 'versionCode=[0-9]+' | head -1; }
 
-go_tab() { tap_text "$1" || tap_text "~$1"; sleep 2; }
+go_tab() { hide_kb; tap_text "$1" || tap_text "~$1"; sleep 2; }
 
 #################### 1. self-update: install previous release, update from inside the app
 adb logcat -c
@@ -160,7 +161,7 @@ if [ -n "$CHROME" ]; then
   adb shell "echo 'chrome --disable-fre --no-default-browser-check --no-first-run' > /data/local/tmp/chrome-command-line"
   go_tab "Aplikacije"; sleep 3
   tap_text "Pretraga" && adb shell input text "Chrome"; sleep 3
-  adb shell input keyevent 111; sleep 1
+  hide_kb
   if tap_text "Chrome"; then
     tap_text "Blokiraj mrežu"; tap_text "Zatvori"
     shot 31-apps-chrome-blocked
@@ -168,7 +169,7 @@ if [ -n "$CHROME" ]; then
     sleep 15; shot 32-chrome
     adb shell am start -n $PKG/.ui.MainActivity >/dev/null 2>&1; sleep 4
     go_tab "Dnevnik"; tap_text "Blokirano"; sleep 2; shot 33-log-blocked
-    if has_text "Chrome"; then ok "firewall: Chrome upiti blokirani"; else bad "firewall: nema blokiranih Chrome upita u dnevniku"; fi
+    if has_text "Chrome · "; then ok "firewall: Chrome upiti blokirani"; else bad "firewall: nema blokiranih Chrome upita u dnevniku"; fi
     # undo
     go_tab "Aplikacije"; sleep 2; tap_text "Chrome" && tap_text "Filtriraj" && tap_text "Zatvori"
   else bad "firewall: Chrome nije u listi"; fi
@@ -179,7 +180,8 @@ go_tab "Filteri"; tap_text "Moja pravila"
 if tap_text "||reklame.example^"; then
   adb shell "input text '||example.org^'"; adb shell input keyevent 66
   adb shell "input text '@@||doubleclick.net^'"
-  adb shell input keyevent 111; sleep 1
+  hide_kb
+  hide_kb
   tap_text "Sačuvaj"; sleep 3; shot 23-rules
   expect_blocked example.org "moje pravilo (blokiraj)"
   expect_allowed stats.doubleclick.net "moje pravilo (dozvoli)"
@@ -188,7 +190,7 @@ else bad "moja pravila: polje nije nađeno"; fi
 #################### 8. YouTube: list, search, play, SponsorBlock
 go_tab "YouTube"; sleep 8; shot 40-youtube
 if has_text "Greška"; then bad "YouTube lista: greška"; else ok "YouTube lista se učitava"; fi
-tap_text "Pretraži" && adb shell input text "linus%stech%stips"; adb shell input keyevent 66; sleep 12
+tap_text "Pretraži" && adb shell input text "linus%stech%stips"; adb shell input keyevent 66; sleep 12; hide_kb
 shot 41-yt-search
 adb logcat -c
 adb shell input tap $((W / 2)) $((H * 2 / 5)); echo "tapped first video" >> "$OUT/steps.txt"
@@ -216,6 +218,8 @@ note "CPU u mirovanju: $(( (T1 - T0) )) tikova za 120 s (100 tikova = 1 s proces
 note "memorija: $(adb shell dumpsys meminfo $PKG | grep -E 'TOTAL PSS|TOTAL:' | head -1 | tr -s ' ')"
 
 #################### 10. reboot: shield must come back on its own
+adb shell cat /data/data/$PKG/shared_prefs/adblock.xml > "$OUT/prefs-before-reboot.xml" 2>&1
+adb logcat -d | grep -E "Stit|kravos|Vpn" | tail -200 > "$OUT/log-before-reboot.txt"
 adb reboot
 adb wait-for-device
 for i in $(seq 1 60); do [ "$(adb shell getprop sys.boot_completed | tr -d '\r')" = "1" ] && break; sleep 3; done
@@ -224,6 +228,8 @@ adb root >/dev/null 2>&1; sleep 3
 if vpn_up; then ok "posle restarta zaštita je uključena"; else bad "posle restarta zaštita NIJE uključena"; fi
 expect_blocked tpc.googlesyndication.com "posle restarta"
 adb exec-out screencap -p > "$OUT/90-after-reboot.png"
+adb shell cat /data/data/$PKG/shared_prefs/adblock.xml > "$OUT/prefs-after-reboot.xml" 2>&1
+adb logcat -d | grep -E "Stit|kravos|Vpn|BootReceiver" | tail -200 > "$OUT/log-after-reboot.txt"
 
 #################### wrap up
 PID=$(adb shell pidof $PKG | tr -d '\r')

@@ -15,9 +15,11 @@ import net.kravos.adblock.ui.MainActivity
 class BootReceiver : BroadcastReceiver() {
     override fun onReceive(ctx: Context, intent: Intent) {
         val app = ctx.applicationContext as App
-        if (!app.prefs.autoStart.value || !app.prefs.vpnWanted.value) return
-        if (VpnService.prepare(ctx) != null) return
-        runCatching { ShieldService.start(ctx) }
+        val wanted = app.prefs.vpnWanted.value
+        val consent = VpnService.prepare(ctx) == null
+        android.util.Log.i(net.kravos.adblock.data.Http.TAG, "boot: action=${intent.action} autoStart=${app.prefs.autoStart.value} wanted=$wanted consent=$consent")
+        if (!app.prefs.autoStart.value || !wanted || !consent) return
+        runCatching { ShieldService.start(ctx) }.onFailure { android.util.Log.w(net.kravos.adblock.data.Http.TAG, "boot start failed", it) }
     }
 }
 
