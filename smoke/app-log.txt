@@ -1,20 +1,22 @@
-2757:12-21 14:57:42.009   328   328 D AndroidRuntime: >>>>>> START com.android.internal.os.ZygoteInit uid 0 <<<<<<
-2760:12-21 14:57:42.024   328   328 I AndroidRuntime: Using default boot image
-2761:12-21 14:57:42.024   328   328 I AndroidRuntime: Leaving lock profiling enabled
-8031:12-21 14:57:47.322   512   536 D SystemServerTimingAsync: InitThreadPoolExec:Update app-ops uidState in case package net.kravos.adblock changed
-8032:12-21 14:57:47.322   512   536 D SystemServerInitThreadPool: Started executing Update app-ops uidState in case package net.kravos.adblock changed
-8035:12-21 14:57:47.323   512   536 D SystemServerInitThreadPool: Finished executing Update app-ops uidState in case package net.kravos.adblock changed
-8036:12-21 14:57:47.323   512   536 V SystemServerTimingAsync: InitThreadPoolExec:Update app-ops uidState in case package net.kravos.adblock changed took to complete: 1ms
-10004:12-21 14:57:47.891   738   738 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
-10730:12-21 14:57:48.170   512   512 V StorageManagerService: Package net.kravos.adblock does not have legacy storage
-18906:12-21 14:57:56.829  1197  1230 I Launcher.IconCache: Database bulk icon loading failed, using fallback bulk icon loading for: ComponentInfo{net.kravos.adblock/net.kravos.adblock.ui.MainActivity}
-24475:12-21 14:58:05.456   512   541 I ActivityManager: Start proc 3513:net.kravos.adblock/u0a192 for broadcast {net.kravos.adblock/net.kravos.adblock.vpn.BootReceiver}
-24545:12-21 14:58:05.563  3513  3513 D nativeloader: Configuring clns-6 for other apk /data/app/~~wZmduW_uv19oTXogn-0xBw==/net.kravos.adblock-TV-zZGcgWIMxoqyWw1zufA==/base.apk. target_sdk_version=35, uses_libraries=, library_path=/data/app/~~wZmduW_uv19oTXogn-0xBw==/net.kravos.adblock-TV-zZGcgWIMxoqyWw1zufA==/lib/x86_64:/data/app/~~wZmduW_uv19oTXogn-0xBw==/net.kravos.adblock-TV-zZGcgWIMxoqyWw1zufA==/base.apk!/lib/x86_64, permitted_path=/data:/mnt/expand:/data/user/0/net.kravos.adblock
-24555:12-21 14:58:05.590  3513  3513 V GraphicsEnvironment: ANGLE GameManagerService for net.kravos.adblock: false
-24556:12-21 14:58:05.590  3513  3513 V GraphicsEnvironment: net.kravos.adblock is not listed in per-application setting
-24666:12-21 14:58:05.686  3513  3513 I Stit    : boot: action=android.intent.action.BOOT_COMPLETED autoStart=true wanted=true consent=false
-24675:12-21 14:58:05.714  3513  3513 D WM-RescheduleReceiver: Received intent Intent { act=android.intent.action.BOOT_COMPLETED flg=0x89000010 cmp=net.kravos.adblock/androidx.work.impl.background.systemalarm.RescheduleReceiver (has extras) }
-24728:12-21 14:58:05.813   512   847 E JobScheduler.JobStatus: App net.kravos.adblock became active but still in NEVER bucket
-24740:12-21 14:58:05.897   512   697 E JobScheduler.JobStatus: App net.kravos.adblock became active but still in NEVER bucket
-31078:12-21 14:58:10.734  3513  3953 D ProfileInstaller: Skipping profile installation for net.kravos.adblock
-33609:12-21 14:58:35.717   512   594 D ActivityManager: freezing 3513 net.kravos.adblock
+2737:12-21 15:18:28.116   328   328 D AndroidRuntime: >>>>>> START com.android.internal.os.ZygoteInit uid 0 <<<<<<
+2738:12-21 15:18:28.120   328   328 I AndroidRuntime: Using default boot image
+2739:12-21 15:18:28.120   328   328 I AndroidRuntime: Leaving lock profiling enabled
+8054:12-21 15:18:33.970   512   536 D SystemServerTimingAsync: InitThreadPoolExec:Update app-ops uidState in case package net.kravos.adblock changed
+8055:12-21 15:18:33.970   512   536 D SystemServerInitThreadPool: Started executing Update app-ops uidState in case package net.kravos.adblock changed
+8058:12-21 15:18:33.971   512   536 D SystemServerInitThreadPool: Finished executing Update app-ops uidState in case package net.kravos.adblock changed
+8059:12-21 15:18:33.971   512   536 V SystemServerTimingAsync: InitThreadPoolExec:Update app-ops uidState in case package net.kravos.adblock changed took to complete: 2ms
+9845:12-21 15:18:34.561   735   735 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+11014:12-21 15:18:35.340   512   512 V StorageManagerService: Package net.kravos.adblock does not have legacy storage
+19418:12-21 15:18:43.702  1165  1195 I Launcher.IconCache: Database bulk icon loading failed, using fallback bulk icon loading for: ComponentInfo{net.kravos.adblock/net.kravos.adblock.ui.MainActivity}
+24530:12-21 15:18:51.945   512   541 I ActivityManager: Start proc 3437:net.kravos.adblock/u0a192 for broadcast {net.kravos.adblock/net.kravos.adblock.vpn.BootReceiver}
+24642:12-21 15:18:52.325  3437  3437 D nativeloader: Configuring clns-6 for other apk /data/app/~~GFr7EP_azs58EIPXGMb-Bg==/net.kravos.adblock-6CvIbuV_fcRfex8wDM0fiQ==/base.apk. target_sdk_version=35, uses_libraries=, library_path=/data/app/~~GFr7EP_azs58EIPXGMb-Bg==/net.kravos.adblock-6CvIbuV_fcRfex8wDM0fiQ==/lib/x86_64:/data/app/~~GFr7EP_azs58EIPXGMb-Bg==/net.kravos.adblock-6CvIbuV_fcRfex8wDM0fiQ==/base.apk!/lib/x86_64, permitted_path=/data:/mnt/expand:/data/user/0/net.kravos.adblock
+24668:12-21 15:18:52.372  3437  3437 V GraphicsEnvironment: ANGLE GameManagerService for net.kravos.adblock: false
+24669:12-21 15:18:52.372  3437  3437 V GraphicsEnvironment: net.kravos.adblock is not listed in per-application setting
+24696:12-21 15:18:52.487   512   764 I Vpn     : Switched from [Legacy VPN] to net.kravos.adblock
+24699:12-21 15:18:52.490  3437  3437 I Stit    : boot: action=android.intent.action.BOOT_COMPLETED autoStart=true wanted=true consent=true
+24738:12-21 15:18:52.493   512  2541 I ActivityManager: Background started FGS: Allowed [callingPackage: net.kravos.adblock; callingUid: 10192; uidState: RCVR; uidBFSL: n/a; intent: Intent { act=net.kravos.adblock.START cmp=net.kravos.adblock/.vpn.ShieldService }; code:BOOT_COMPLETED; tempAllowListReason:<c15f73c android.intent.action.BOOT_COMPLETED/u0,reasonCode:BOOT_COMPLETED,duration:20000,callingUid:1000>; targetSdkVersion:35; callerTargetSdkVersion:35; startForegroundCount:0; bindFromPackage:null: isBindService:false]
+24752:12-21 15:18:52.557   512  2265 W ActivityManager: Foreground service started from background can not have location/camera/microphone access: service net.kravos.adblock/.vpn.ShieldService
+24951:12-21 15:18:52.952   512  1770 I Vpn     : Established by net.kravos.adblock on tun0
+25073:12-21 15:18:53.108   715   715 D nativeloader: Configuring clns-7 for other apk . target_sdk_version=35, uses_libraries=, library_path=/data/app/~~GFr7EP_azs58EIPXGMb-Bg==/net.kravos.adblock-6CvIbuV_fcRfex8wDM0fiQ==/lib/x86_64:/data/app/~~GFr7EP_azs58EIPXGMb-Bg==/net.kravos.adblock-6CvIbuV_fcRfex8wDM0fiQ==/base.apk!/lib/x86_64, permitted_path=/data:/mnt/expand
+25139:12-21 15:18:53.218  3437  3437 D WM-RescheduleReceiver: Received intent Intent { act=android.intent.action.BOOT_COMPLETED flg=0x89000010 cmp=net.kravos.adblock/androidx.work.impl.background.systemalarm.RescheduleReceiver (has extras) }
+32005:12-21 15:18:58.035  3437  4061 D ProfileInstaller: Skipping profile installation for net.kravos.adblock

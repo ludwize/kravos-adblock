@@ -1,7 +1,7 @@
 Starting: Intent { cmp=net.kravos.adblock/.ui.MainActivity }
 Status: ok
 LaunchState: COLD
-Activity: net.kravos.adblock/.ui.MainActivity
-TotalTime: 1637
-WaitTime: 1646
+Activity: com.google.android.permissioncontroller/com.android.permissioncontroller.permission.ui.GrantPermissionsActivity
+TotalTime: 2636
+WaitTime: 2659
 Complete

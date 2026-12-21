@@ -1,37 +1,37 @@
-12-21 14:54:19.553  6102  6102 I ImeTracker: net.kravos.adblock:90cf84b8: onRequestHide at ORIGIN_CLIENT_HIDE_SOFT_INPUT reason HIDE_SOFT_INPUT
-12-21 14:54:19.554   516  2277 I ImeTracker: net.kravos.adblock:90cf84b8: onCancelled at PHASE_SERVER_SHOULD_HIDE
-12-21 14:54:19.556  6102  6102 I ImeTracker: net.kravos.adblock:90a4f75e: onRequestHide at ORIGIN_CLIENT_HIDE_SOFT_INPUT reason HIDE_SOFT_INPUT_BY_INSETS_API
-12-21 14:54:19.557  6102  6102 I ImeTracker: net.kravos.adblock:90a4f75e: onCancelled at PHASE_CLIENT_APPLY_ANIMATION
-12-21 14:54:19.558  1530  1530 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=net.kravos.adblock fieldId=0 fieldName=null extras=null}, true)
-12-21 14:54:20.532  6102  6102 E StitYT  : extract failed
-12-21 14:54:20.532  6102  6102 E StitYT  : org.schabi.newpipe.extractor.exceptions.SignInConfirmNotBotException: YouTube probably temporarily blocked anonymous watch access with this IP , got error LOGIN_REQUIRED: "Sign in to confirm that you're not a bot"
-12-21 14:54:20.532  6102  6102 E StitYT  : 	at org.schabi.newpipe.extractor.services.youtube.extractors.YoutubeStreamExtractor.checkPlayabilityStatus(Unknown Source:89)
-12-21 14:54:20.532  6102  6102 E StitYT  : 	at org.schabi.newpipe.extractor.services.youtube.extractors.YoutubeStreamExtractor.fetchAndroidClient(Unknown Source:29)
-12-21 14:54:20.532  6102  6102 E StitYT  : 	at org.schabi.newpipe.extractor.services.youtube.extractors.YoutubeStreamExtractor.onFetchPage(Unknown Source:29)
-12-21 14:54:20.532  6102  6102 E StitYT  : 	at org.schabi.newpipe.extractor.Extractor.fetchPage(Unknown Source:21)
-12-21 14:54:20.532  6102  6102 E StitYT  : 	at org.schabi.newpipe.extractor.stream.StreamInfo.getInfo(SourceFile:6)
-12-21 14:54:20.532  6102  6102 E StitYT  : 	at org.schabi.newpipe.extractor.stream.StreamInfo.getInfo(SourceFile:4)
-12-21 14:54:20.532  6102  6102 E StitYT  : 	at org.schabi.newpipe.extractor.stream.StreamInfo.getInfo(SourceFile:2)
-12-21 14:54:20.532  6102  6102 E StitYT  : 	at q4.h.invokeSuspend(Unknown Source:8)
-12-21 14:54:20.532  6102  6102 E StitYT  : 	at J3.a.resumeWith(Unknown Source:8)
-12-21 14:54:20.532  6102  6102 E StitYT  : 	at a4.B.run(Unknown Source:106)
-12-21 14:54:20.532  6102  6102 E StitYT  : 	at U2.a.run(Unknown Source:10)
-12-21 14:54:20.532  6102  6102 E StitYT  : 	at h4.j.run(Unknown Source:2)
-12-21 14:54:20.532  6102  6102 E StitYT  : 	at h4.a.run(Unknown Source:92)
-12-21 14:54:24.553  6102  6102 I StitYT  : state=1 playing=false pos=0 size=0x0
-12-21 14:54:29.553  6102  6102 I StitYT  : state=1 playing=false pos=0 size=0x0
-12-21 14:54:34.554  6102  6102 I StitYT  : state=1 playing=false pos=0 size=0x0
-12-21 14:54:39.554  6102  6102 I StitYT  : state=1 playing=false pos=0 size=0x0
-12-21 14:54:44.554  6102  6102 I StitYT  : state=1 playing=false pos=0 size=0x0
-12-21 14:54:49.555  6102  6102 I StitYT  : state=1 playing=false pos=0 size=0x0
-12-21 14:54:54.555  6102  6102 I StitYT  : state=1 playing=false pos=0 size=0x0
-12-21 14:54:59.556  6102  6102 I StitYT  : state=1 playing=false pos=0 size=0x0
-12-21 14:55:04.556  6102  6102 I StitYT  : state=1 playing=false pos=0 size=0x0
-12-21 14:55:09.557  6102  6102 I StitYT  : state=1 playing=false pos=0 size=0x0
-12-21 14:55:14.557  6102  6102 I StitYT  : state=1 playing=false pos=0 size=0x0
-12-21 14:55:19.558  6102  6102 I StitYT  : state=1 playing=false pos=0 size=0x0
-12-21 14:57:27.848   516   562 E ActivityTaskManager: setVisibility=true while transition is not collecting or finishing ActivityRecord{6623dea u0 net.kravos.adblock/.ui.MainActivity t9} caller=com.android.server.wm.ActivityRecord.setVisibility:5287 com.android.server.wm.TaskFragment.resumeTopActivity:1393 com.android.server.wm.Task.resumeTopActivityInnerLocked:5044 com.android.server.wm.Task.resumeTopActivityUncheckedLocked:4974 com.android.server.wm.Task.resumeTopActivityUncheckedLocked:5025 com.android.server.wm.RootWindowContainer.lambda$applySleepTokens$20:2428 com.android.server.wm.RootWindowContainer.$r8$lambda$9xL80GDJRExKql35hTmQVg_ieD8:0 com.android.server.wm.RootWindowContainer$$ExternalSyntheticLambda10.accept:0 
-12-21 14:57:27.933   516  1743 I ImeTracker: net.kravos.adblock:a0676671: onRequestHide at ORIGIN_SERVER_HIDE_INPUT reason HIDE_SAME_WINDOW_FOCUSED_WITHOUT_EDITOR
-12-21 14:57:27.933   516  1743 I ImeTracker: net.kravos.adblock:a0676671: onCancelled at PHASE_SERVER_SHOULD_HIDE
-12-21 14:57:27.934  1530  1530 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=net.kravos.adblock fieldId=0 fieldName=null extras=null}, false)
-12-21 14:57:29.924  6102  7490 I .kravos.adblock: Explicit concurrent copying GC freed 99219(5046KB) AllocSpace objects, 30(1856KB) LOS objects, 49% free, 10MB/20MB, paused 13us,11us total 20.441ms
+12-21 15:15:03.001  6343  6343 I ImeTracker: net.kravos.adblock:aa66b934: onRequestHide at ORIGIN_CLIENT_HIDE_SOFT_INPUT reason HIDE_SOFT_INPUT
+12-21 15:15:03.001   515   813 I ImeTracker: net.kravos.adblock:aa66b934: onCancelled at PHASE_SERVER_SHOULD_HIDE
+12-21 15:15:03.001  6343  6343 I ImeTracker: net.kravos.adblock:c3faee01: onRequestHide at ORIGIN_CLIENT_HIDE_SOFT_INPUT reason HIDE_SOFT_INPUT_BY_INSETS_API
+12-21 15:15:03.001  6343  6343 I ImeTracker: net.kravos.adblock:c3faee01: onCancelled at PHASE_CLIENT_APPLY_ANIMATION
+12-21 15:15:03.003  1522  1522 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=net.kravos.adblock fieldId=0 fieldName=null extras=null}, true)
+12-21 15:15:04.039  6343  6343 E StitYT  : extract failed
+12-21 15:15:04.039  6343  6343 E StitYT  : org.schabi.newpipe.extractor.exceptions.SignInConfirmNotBotException: YouTube probably temporarily blocked anonymous watch access with this IP , got error LOGIN_REQUIRED: "Sign in to confirm that you're not a bot"
+12-21 15:15:04.039  6343  6343 E StitYT  : 	at org.schabi.newpipe.extractor.services.youtube.extractors.YoutubeStreamExtractor.checkPlayabilityStatus(Unknown Source:89)
+12-21 15:15:04.039  6343  6343 E StitYT  : 	at org.schabi.newpipe.extractor.services.youtube.extractors.YoutubeStreamExtractor.fetchAndroidClient(Unknown Source:29)
+12-21 15:15:04.039  6343  6343 E StitYT  : 	at org.schabi.newpipe.extractor.services.youtube.extractors.YoutubeStreamExtractor.onFetchPage(Unknown Source:29)
+12-21 15:15:04.039  6343  6343 E StitYT  : 	at org.schabi.newpipe.extractor.Extractor.fetchPage(Unknown Source:21)
+12-21 15:15:04.039  6343  6343 E StitYT  : 	at org.schabi.newpipe.extractor.stream.StreamInfo.getInfo(SourceFile:6)
+12-21 15:15:04.039  6343  6343 E StitYT  : 	at org.schabi.newpipe.extractor.stream.StreamInfo.getInfo(SourceFile:4)
+12-21 15:15:04.039  6343  6343 E StitYT  : 	at org.schabi.newpipe.extractor.stream.StreamInfo.getInfo(SourceFile:2)
+12-21 15:15:04.039  6343  6343 E StitYT  : 	at q4.h.invokeSuspend(Unknown Source:8)
+12-21 15:15:04.039  6343  6343 E StitYT  : 	at J3.a.resumeWith(Unknown Source:8)
+12-21 15:15:04.039  6343  6343 E StitYT  : 	at a4.B.run(Unknown Source:106)
+12-21 15:15:04.039  6343  6343 E StitYT  : 	at U2.a.run(Unknown Source:10)
+12-21 15:15:04.039  6343  6343 E StitYT  : 	at h4.j.run(Unknown Source:2)
+12-21 15:15:04.039  6343  6343 E StitYT  : 	at h4.a.run(Unknown Source:92)
+12-21 15:15:08.001  6343  6343 I StitYT  : state=1 playing=false pos=0 size=0x0
+12-21 15:15:13.001  6343  6343 I StitYT  : state=1 playing=false pos=0 size=0x0
+12-21 15:15:18.002  6343  6343 I StitYT  : state=1 playing=false pos=0 size=0x0
+12-21 15:15:23.002  6343  6343 I StitYT  : state=1 playing=false pos=0 size=0x0
+12-21 15:15:28.003  6343  6343 I StitYT  : state=1 playing=false pos=0 size=0x0
+12-21 15:15:33.003  6343  6343 I StitYT  : state=1 playing=false pos=0 size=0x0
+12-21 15:15:38.004  6343  6343 I StitYT  : state=1 playing=false pos=0 size=0x0
+12-21 15:15:43.004  6343  6343 I StitYT  : state=1 playing=false pos=0 size=0x0
+12-21 15:15:48.005  6343  6343 I StitYT  : state=1 playing=false pos=0 size=0x0
+12-21 15:15:53.005  6343  6343 I StitYT  : state=1 playing=false pos=0 size=0x0
+12-21 15:15:58.006  6343  6343 I StitYT  : state=1 playing=false pos=0 size=0x0
+12-21 15:16:03.006  6343  6343 I StitYT  : state=1 playing=false pos=0 size=0x0
+12-21 15:18:11.304   515   561 E ActivityTaskManager: setVisibility=true while transition is not collecting or finishing ActivityRecord{ee8c77b u0 net.kravos.adblock/.ui.MainActivity t10} caller=com.android.server.wm.ActivityRecord.setVisibility:5287 com.android.server.wm.TaskFragment.resumeTopActivity:1393 com.android.server.wm.Task.resumeTopActivityInnerLocked:5044 com.android.server.wm.Task.resumeTopActivityUncheckedLocked:4974 com.android.server.wm.Task.resumeTopActivityUncheckedLocked:5025 com.android.server.wm.RootWindowContainer.lambda$applySleepTokens$20:2428 com.android.server.wm.RootWindowContainer.$r8$lambda$9xL80GDJRExKql35hTmQVg_ieD8:0 com.android.server.wm.RootWindowContainer$$ExternalSyntheticLambda10.accept:0 
+12-21 15:18:11.367   515  2179 I ImeTracker: net.kravos.adblock:f87a473: onRequestHide at ORIGIN_SERVER_HIDE_INPUT reason HIDE_SAME_WINDOW_FOCUSED_WITHOUT_EDITOR
+12-21 15:18:11.368   515  2179 I ImeTracker: net.kravos.adblock:f87a473: onCancelled at PHASE_SERVER_SHOULD_HIDE
+12-21 15:18:11.368  1522  1522 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=net.kravos.adblock fieldId=0 fieldName=null extras=null}, false)
+12-21 15:18:13.415  6343  6492 I .kravos.adblock: Explicit concurrent copying GC freed 109627(5689KB) AllocSpace objects, 29(1840KB) LOS objects, 49% free, 10MB/20MB, paused 15us,11us total 20.342ms

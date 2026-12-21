@@ -1,32 +1,34 @@
-INFO  instalirana stara verzija versionCode=10
+INFO  instalirana stara verzija versionCode=11
 PASS  VPN se uključuje
 PASS  osnovno: doubleclick.net blokiran (127.0.0.1)
 PASS  osnovno: pagead2.googlesyndication.com blokiran (127.0.0.1)
-PASS  osnovno: example.com radi (172.66.147.243)
-PASS  osnovno: github.com radi (48.200.82.112)
-FAIL  samoažuriranje: nema dugmeta 'Preuzmi i instaliraj'
-INFO  testirana verzija versionCode=11
+PASS  osnovno: example.com radi (104.20.23.154)
+PASS  osnovno: github.com radi (172.139.64.112)
+PASS  samoažuriranje: versionCode=11 -> versionCode=12
+PASS  zaštita se sama vratila posle ažuriranja
+PASS  posle ažuriranja: securepubads.g.doubleclick.net blokiran (127.0.0.1)
+INFO  testirana verzija versionCode=12
 PASS  posle preuzimanja listi: adnxs.com blokiran (127.0.0.1)
 PASS  pauza (reklame prolaze): googleadservices.com radi (142.251.34.194)
 PASS  nastavak posle pauze: adservice.google.com blokiran (127.0.0.1)
 PASS  Quad9 DoT: wikipedia.org radi (198.35.26.224)
 PASS  Quad9 DoT: ad.doubleclick.net blokiran (127.0.0.1)
 PASS  Quad9 UDP: mozilla.org radi (35.190.14.201)
-PASS  Quad9 DoH: debian.org radi (151.101.194.132)
+PASS  Quad9 DoH: debian.org radi (151.101.66.132)
 PASS  Mullvad DoH: kernel.org radi (172.105.4.254)
-PASS  Cloudflare DoH: python.org radi (151.101.192.223)
-FAIL  firewall: nema blokiranih Chrome upita u dnevniku
+PASS  Cloudflare DoH: python.org radi (151.101.64.223)
+PASS  firewall: Chrome upiti blokirani
 PASS  moje pravilo (blokiraj): example.org blokiran (127.0.0.1)
-FAIL  moje pravilo (dozvoli): stats.doubleclick.net se ne razrešava (none)
+PASS  moje pravilo (dozvoli): googleads.g.doubleclick.net radi (142.251.154.155)
 PASS  YouTube lista se učitava
 FAIL  YouTube: izvlačenje nije uspelo
 FAIL  YouTube: reprodukcija ne ide
 INFO  YouTube: pozicija posle ~60 s = 0 s
 INFO  YouTube: rezolucija size=0x0
 INFO  SponsorBlock: nije bilo preskakanja u prvih 60 s
-INFO  12-21 14:54:20.532  6102  6102 E StitYT  : extract failed
-INFO  CPU u mirovanju: 2 tikova za 120 s (100 tikova = 1 s procesora)
-INFO  memorija:  TOTAL PSS: 65896 TOTAL RSS: 179188 TOTAL SWAP PSS: 412
-FAIL  posle restarta zaštita NIJE uključena
-FAIL  posle restarta: tpc.googlesyndication.com NIJE blokiran (142.250.73.129)
+INFO  12-21 15:15:04.039  6343  6343 E StitYT  : extract failed
+INFO  CPU u mirovanju: 0 tikova za 120 s (100 tikova = 1 s procesora)
+INFO  memorija:  TOTAL PSS: 66608 TOTAL RSS: 179392 TOTAL SWAP PSS: 403
+PASS  posle restarta zaštita je uključena
+PASS  posle restarta: tpc.googlesyndication.com blokiran (127.0.0.1)
 PASS  bez rušenja

@@ -7,7 +7,9 @@ shot 03-home-on
 tapped Podešavanja
 tapped Proveri
 shot 06-update-check
-not found: Preuzmi i instaliraj
+tapped Preuzmi i instaliraj
+shot 07-installer
+tapped Update
 shot 04-home-after-dns
 shot 05-home-scroll
 tapped Dnevnik
@@ -42,7 +44,7 @@ shot 52-settings-dns
 tapped Aplikacije
 tapped Pretraga
 tapped Chrome
-not found: Blokiraj mrežu
+tapped Blokiraj mrežu
 not found: Zatvori
 shot 31-apps-chrome-blocked
 shot 32-chrome
@@ -50,9 +52,7 @@ tapped Dnevnik
 tapped Blokirano
 shot 33-log-blocked
 tapped Aplikacije
-tapped Chrome
-tapped Filtriraj
-not found: Zatvori
+not found: Chrome
 tapped Filteri
 tapped Moja pravila
 tapped ||reklame.example^
