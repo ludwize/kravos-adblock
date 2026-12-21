@@ -56,11 +56,17 @@ object YtRepo {
 
     private fun items(list: List<InfoItem>): List<Vid> = list.filterIsInstance<StreamInfoItem>().map(::toVid)
 
+    /** YouTube removed the Trending page, so the kiosk often fails; fall back to a plain search. */
     suspend fun trending(): List<Vid> = withContext(Dispatchers.IO) {
         init()
-        val ex = ServiceList.YouTube.kioskList.getExtractorById("Trending", null)
-        ex.fetchPage()
-        KioskInfo.getInfo(ex).relatedItems.map(::toVid)
+        val kiosk = runCatching {
+            val ex = ServiceList.YouTube.kioskList.getExtractorById("Trending", null)
+            ex.fetchPage()
+            KioskInfo.getInfo(ex).relatedItems.map(::toVid)
+        }.getOrNull()
+        if (!kiosk.isNullOrEmpty()) return@withContext kiosk
+        val qh = ServiceList.YouTube.searchQHFactory.fromQuery("popularno danas", listOf(YoutubeSearchQueryHandlerFactory.VIDEOS), "")
+        items(SearchInfo.getInfo(ServiceList.YouTube, qh).relatedItems)
     }
 
     suspend fun search(q: String): List<Vid> = withContext(Dispatchers.IO) {

@@ -93,7 +93,7 @@ fun YouTubeScreen(registerBack: ((() -> Boolean)?) -> Unit) {
 private fun YtBrowse(onPlay: (Vid) -> Unit) {
     val scope = rememberCoroutineScope()
     var query by remember { mutableStateOf("") }
-    var title by remember { mutableStateOf("U trendu") }
+    var title by remember { mutableStateOf("Popularno") }
     var items by remember { mutableStateOf<List<Vid>>(emptyList()) }
     var loading by remember { mutableStateOf(true) }
     var error by remember { mutableStateOf<String?>(null) }
@@ -103,7 +103,7 @@ private fun YtBrowse(onPlay: (Vid) -> Unit) {
         scope.launch {
             try {
                 items = if (q.isNullOrBlank()) YtRepo.trending() else YtRepo.search(q.trim())
-                title = if (q.isNullOrBlank()) "U trendu" else "Rezultati: ${q.trim()}"
+                title = if (q.isNullOrBlank()) "Popularno" else "Rezultati: ${q.trim()}"
             } catch (e: Exception) {
                 error = e.message?.take(200) ?: e.javaClass.simpleName
             }
